@@ -3,6 +3,8 @@ gdjs.NightCode.localVariables = [];
 gdjs.NightCode.idToCallbackMap = new Map();
 gdjs.NightCode.GDBear_9595SmlObjects2_1final = [];
 
+gdjs.NightCode.GDBonnieObjects1_1final = [];
+
 gdjs.NightCode.GDBonnieObjects2_1final = [];
 
 gdjs.NightCode.GDBonnieObjects3_1final = [];
@@ -105,9 +107,13 @@ gdjs.NightCode.GDWallsObjects1_1final = [];
 
 gdjs.NightCode.GDWallsObjects2_1final = [];
 
+gdjs.NightCode.GDbuttonObjects2_1final = [];
+
 gdjs.NightCode.GDdoor2Objects2_1final = [];
 
 gdjs.NightCode.GDdoorObjects2_1final = [];
+
+gdjs.NightCode.GDfredBearObjects1_1final = [];
 
 gdjs.NightCode.GDfredBearObjects2_1final = [];
 
@@ -927,7 +933,7 @@ gdjs.NightCode.GDpadObjects8= [];
 
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects = Hashtable.newFrom({"Night": gdjs.NightCode.GDNightObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects = Hashtable.newFrom({"Night": gdjs.NightCode.GDNightObjects2});
-gdjs.NightCode.asyncCallback24955884 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25161828 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -937,7 +943,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(24955884, gdjs.NightCode.asyncCallback24955884);
+gdjs.NightCode.idToCallbackMap.set(25161828, gdjs.NightCode.asyncCallback25161828);
 gdjs.NightCode.eventsList0 = function(runtimeScene) {
 
 {
@@ -948,7 +954,7 @@ gdjs.NightCode.eventsList0 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback24955884(runtimeScene, asyncObjectsList)), 24955884, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25161828(runtimeScene, asyncObjectsList)), 25161828, asyncObjectsList);
 }
 }
 
@@ -956,7 +962,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), 
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects = Hashtable.newFrom({"Night": gdjs.NightCode.GDNightObjects2});
-gdjs.NightCode.asyncCallback12879524 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25164244 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -966,7 +972,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(12879524, gdjs.NightCode.asyncCallback12879524);
+gdjs.NightCode.idToCallbackMap.set(25164244, gdjs.NightCode.asyncCallback25164244);
 gdjs.NightCode.eventsList1 = function(runtimeScene) {
 
 {
@@ -977,7 +983,7 @@ gdjs.NightCode.eventsList1 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.NightCode.asyncCallback12879524(runtimeScene, asyncObjectsList)), 12879524, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.NightCode.asyncCallback25164244(runtimeScene, asyncObjectsList)), 25164244, asyncObjectsList);
 }
 }
 
@@ -1140,7 +1146,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDGSPMObjects4.length;i<l;++i) {
 gdjs.NightCode.GDGSPMObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27957188);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25190300);
 }
 }
 }
@@ -1161,14 +1167,14 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback27956116 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25189036 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
 gdjs.NightCode.eventsList5(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(27956116, gdjs.NightCode.asyncCallback27956116);
+gdjs.NightCode.idToCallbackMap.set(25189036, gdjs.NightCode.asyncCallback25189036);
 gdjs.NightCode.eventsList6 = function(runtimeScene) {
 
 {
@@ -1180,7 +1186,7 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGSPMObjects3) asyncObjectsList.addObject("GSPM", obj);
 for (const obj of gdjs.NightCode.GDHBFObjects3) asyncObjectsList.addObject("HBF", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback27956116(runtimeScene, asyncObjectsList)), 27956116, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25189036(runtimeScene, asyncObjectsList)), 25189036, asyncObjectsList);
 }
 }
 
@@ -1191,7 +1197,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), 
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDHBFObjects3Objects = Hashtable.newFrom({"HBF": gdjs.NightCode.GDHBFObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDLeather_95959595Cleaner_95959595CanObjects3Objects = Hashtable.newFrom({"Leather_Cleaner_Can": gdjs.NightCode.GDLeather_9595Cleaner_9595CanObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDHBFObjects3Objects = Hashtable.newFrom({"HBF": gdjs.NightCode.GDHBFObjects3});
-gdjs.NightCode.asyncCallback18119916 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25201692 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Night", false);
 }
@@ -1199,7 +1205,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(18119916, gdjs.NightCode.asyncCallback18119916);
+gdjs.NightCode.idToCallbackMap.set(25201692, gdjs.NightCode.asyncCallback25201692);
 gdjs.NightCode.eventsList7 = function(runtimeScene) {
 
 {
@@ -1209,7 +1215,7 @@ gdjs.NightCode.eventsList7 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), (runtimeScene) => (gdjs.NightCode.asyncCallback18119916(runtimeScene, asyncObjectsList)), 18119916, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), (runtimeScene) => (gdjs.NightCode.asyncCallback25201692(runtimeScene, asyncObjectsList)), 25201692, asyncObjectsList);
 }
 }
 
@@ -1218,7 +1224,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDLeather_95959595Cleaner_95959595CanObjects3Objects = Hashtable.newFrom({"Leather_Cleaner_Can": gdjs.NightCode.GDLeather_9595Cleaner_9595CanObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDHBFObjects3Objects = Hashtable.newFrom({"HBF": gdjs.NightCode.GDHBFObjects3});
-gdjs.NightCode.asyncCallback9600980 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25207404 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("F"), gdjs.NightCode.GDFObjects4);
 
@@ -1228,7 +1234,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("F"), gdjs.NightCode.GDFObjects4);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(9600980, gdjs.NightCode.asyncCallback9600980);
+gdjs.NightCode.idToCallbackMap.set(25207404, gdjs.NightCode.asyncCallback25207404);
 gdjs.NightCode.eventsList8 = function(runtimeScene) {
 
 {
@@ -1239,7 +1245,7 @@ gdjs.NightCode.eventsList8 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFObjects3) asyncObjectsList.addObject("F", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.NightCode.asyncCallback9600980(runtimeScene, asyncObjectsList)), 9600980, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.NightCode.asyncCallback25207404(runtimeScene, asyncObjectsList)), 25207404, asyncObjectsList);
 }
 }
 
@@ -1250,7 +1256,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3)
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDHBFObjects3Objects = Hashtable.newFrom({"HBF": gdjs.NightCode.GDHBFObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDLeather_95959595Cleaner_95959595CanObjects3Objects = Hashtable.newFrom({"Leather_Cleaner_Can": gdjs.NightCode.GDLeather_9595Cleaner_9595CanObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDHBFObjects3Objects = Hashtable.newFrom({"HBF": gdjs.NightCode.GDHBFObjects3});
-gdjs.NightCode.asyncCallback16870892 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25216996 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Night", false);
 }
@@ -1258,7 +1264,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(16870892, gdjs.NightCode.asyncCallback16870892);
+gdjs.NightCode.idToCallbackMap.set(25216996, gdjs.NightCode.asyncCallback25216996);
 gdjs.NightCode.eventsList9 = function(runtimeScene) {
 
 {
@@ -1268,7 +1274,7 @@ gdjs.NightCode.eventsList9 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), (runtimeScene) => (gdjs.NightCode.asyncCallback16870892(runtimeScene, asyncObjectsList)), 16870892, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), (runtimeScene) => (gdjs.NightCode.asyncCallback25216996(runtimeScene, asyncObjectsList)), 25216996, asyncObjectsList);
 }
 }
 
@@ -1371,7 +1377,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDHBFObjects4.length;i<l;++i) {
 gdjs.NightCode.GDHBFObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20714460);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25231724);
 }
 }
 if (isConditionTrue_0) {
@@ -1383,14 +1389,14 @@ gdjs.NightCode.eventsList10(runtimeScene, asyncObjectsList);} //End of subevents
 }
 
 
-};gdjs.NightCode.asyncCallback20713852 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25231124 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
 gdjs.NightCode.eventsList11(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(20713852, gdjs.NightCode.asyncCallback20713852);
+gdjs.NightCode.idToCallbackMap.set(25231124, gdjs.NightCode.asyncCallback25231124);
 gdjs.NightCode.eventsList12 = function(runtimeScene) {
 
 {
@@ -1400,7 +1406,7 @@ gdjs.NightCode.eventsList12 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(240), (runtimeScene) => (gdjs.NightCode.asyncCallback20713852(runtimeScene, asyncObjectsList)), 20713852, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(240), (runtimeScene) => (gdjs.NightCode.asyncCallback25231124(runtimeScene, asyncObjectsList)), 25231124, asyncObjectsList);
 }
 }
 
@@ -1428,7 +1434,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbodyObjects3.length;i<l;++i) {
 gdjs.NightCode.GDbodyObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24191196);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25180284);
 }
 }
 if (isConditionTrue_0) {
@@ -1500,7 +1506,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDgas_9595maskObjects3.length;i<l;++i)
 gdjs.NightCode.GDgas_9595maskObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(21498692);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25184012);
 }
 }
 }
@@ -1626,7 +1632,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDGSPMObjects3.length;i<l;++i) {
 gdjs.NightCode.GDGSPMObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27955164);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25188540);
 }
 }
 }
@@ -2239,7 +2245,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDFObjects3.length;i<l;++i) {
 gdjs.NightCode.GDFObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(18998212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25223468);
 }
 }
 }
@@ -2440,7 +2446,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDGitar_9595BObjects3.length;i<l;++i) 
 gdjs.NightCode.GDGitar_9595BObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20712780);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25230172);
 }
 }
 }
@@ -2473,7 +2479,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbodyObjects3.length;i<l;++i) {
 gdjs.NightCode.GDbodyObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20713644);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25230916);
 }
 }
 if (isConditionTrue_0) {
@@ -2563,7 +2569,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbodyObjects3.length;i<l;++i) {
 gdjs.NightCode.GDbodyObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33881460);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25235156);
 }
 }
 }
@@ -2623,7 +2629,7 @@ elseEventsChainSatisfied = true;
 }
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects = Hashtable.newFrom({"Engine_More2": gdjs.NightCode.GDEngine_9595More2Objects2});
-gdjs.NightCode.asyncCallback33884508 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25241012 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2633,7 +2639,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(33884508, gdjs.NightCode.asyncCallback33884508);
+gdjs.NightCode.idToCallbackMap.set(25241012, gdjs.NightCode.asyncCallback25241012);
 gdjs.NightCode.eventsList14 = function(runtimeScene) {
 
 {
@@ -2644,7 +2650,7 @@ gdjs.NightCode.eventsList14 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.NightCode.asyncCallback33884508(runtimeScene, asyncObjectsList)), 33884508, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.NightCode.asyncCallback25241012(runtimeScene, asyncObjectsList)), 25241012, asyncObjectsList);
 }
 }
 
@@ -2652,7 +2658,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), 
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects = Hashtable.newFrom({"Engine_More2": gdjs.NightCode.GDEngine_9595More2Objects2});
-gdjs.NightCode.asyncCallback18437460 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25245508 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2662,7 +2668,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(18437460, gdjs.NightCode.asyncCallback18437460);
+gdjs.NightCode.idToCallbackMap.set(25245508, gdjs.NightCode.asyncCallback25245508);
 gdjs.NightCode.eventsList15 = function(runtimeScene) {
 
 {
@@ -2673,7 +2679,7 @@ gdjs.NightCode.eventsList15 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.NightCode.asyncCallback18437460(runtimeScene, asyncObjectsList)), 18437460, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.NightCode.asyncCallback25245508(runtimeScene, asyncObjectsList)), 25245508, asyncObjectsList);
 }
 }
 
@@ -2685,7 +2691,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore5Objects2Objects = Hashtable.
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore3Objects2Objects = Hashtable.newFrom({"More3": gdjs.NightCode.GDMore3Objects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore4Objects2Objects = Hashtable.newFrom({"More4": gdjs.NightCode.GDMore4Objects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore5Objects2Objects = Hashtable.newFrom({"More5": gdjs.NightCode.GDMore5Objects2});
-gdjs.NightCode.asyncCallback24313180 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25256964 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2695,7 +2701,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(24313180, gdjs.NightCode.asyncCallback24313180);
+gdjs.NightCode.idToCallbackMap.set(25256964, gdjs.NightCode.asyncCallback25256964);
 gdjs.NightCode.eventsList16 = function(runtimeScene) {
 
 {
@@ -2706,7 +2712,7 @@ gdjs.NightCode.eventsList16 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback24313180(runtimeScene, asyncObjectsList)), 24313180, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25256964(runtimeScene, asyncObjectsList)), 25256964, asyncObjectsList);
 }
 }
 
@@ -2714,7 +2720,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), 
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore2Objects2Objects = Hashtable.newFrom({"More2": gdjs.NightCode.GDMore2Objects2});
-gdjs.NightCode.asyncCallback29352244 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25261684 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2724,7 +2730,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(29352244, gdjs.NightCode.asyncCallback29352244);
+gdjs.NightCode.idToCallbackMap.set(25261684, gdjs.NightCode.asyncCallback25261684);
 gdjs.NightCode.eventsList17 = function(runtimeScene) {
 
 {
@@ -2735,7 +2741,7 @@ gdjs.NightCode.eventsList17 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback29352244(runtimeScene, asyncObjectsList)), 29352244, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25261684(runtimeScene, asyncObjectsList)), 25261684, asyncObjectsList);
 }
 }
 
@@ -2743,7 +2749,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), 
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore3Objects2Objects = Hashtable.newFrom({"More3": gdjs.NightCode.GDMore3Objects2});
-gdjs.NightCode.asyncCallback33127652 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25266724 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2753,7 +2759,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(33127652, gdjs.NightCode.asyncCallback33127652);
+gdjs.NightCode.idToCallbackMap.set(25266724, gdjs.NightCode.asyncCallback25266724);
 gdjs.NightCode.eventsList18 = function(runtimeScene) {
 
 {
@@ -2764,7 +2770,7 @@ gdjs.NightCode.eventsList18 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback33127652(runtimeScene, asyncObjectsList)), 33127652, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25266724(runtimeScene, asyncObjectsList)), 25266724, asyncObjectsList);
 }
 }
 
@@ -2772,7 +2778,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), 
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore4Objects2Objects = Hashtable.newFrom({"More4": gdjs.NightCode.GDMore4Objects2});
-gdjs.NightCode.asyncCallback25826148 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25234180 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2782,7 +2788,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(25826148, gdjs.NightCode.asyncCallback25826148);
+gdjs.NightCode.idToCallbackMap.set(25234180, gdjs.NightCode.asyncCallback25234180);
 gdjs.NightCode.eventsList19 = function(runtimeScene) {
 
 {
@@ -2793,7 +2799,7 @@ gdjs.NightCode.eventsList19 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25826148(runtimeScene, asyncObjectsList)), 25826148, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25234180(runtimeScene, asyncObjectsList)), 25234180, asyncObjectsList);
 }
 }
 
@@ -2803,7 +2809,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects = Hashtable.newFrom({"More": gdjs.NightCode.GDMoreObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects = Hashtable.newFrom({"More": gdjs.NightCode.GDMoreObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects = Hashtable.newFrom({"More": gdjs.NightCode.GDMoreObjects2});
-gdjs.NightCode.asyncCallback13172652 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25227972 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjects3);
 
@@ -2813,7 +2819,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Erore"), gdjs.NightCode.GDEroreObjec
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(13172652, gdjs.NightCode.asyncCallback13172652);
+gdjs.NightCode.idToCallbackMap.set(25227972, gdjs.NightCode.asyncCallback25227972);
 gdjs.NightCode.eventsList20 = function(runtimeScene) {
 
 {
@@ -2824,7 +2830,7 @@ gdjs.NightCode.eventsList20 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEroreObjects2) asyncObjectsList.addObject("Erore", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.NightCode.asyncCallback13172652(runtimeScene, asyncObjectsList)), 13172652, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.NightCode.asyncCallback25227972(runtimeScene, asyncObjectsList)), 25227972, asyncObjectsList);
 }
 }
 
@@ -2857,7 +2863,7 @@ gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCo
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects2Objects = Hashtable.newFrom({"Ok": gdjs.NightCode.GDOkObjects2});
-gdjs.NightCode.userFunc0x1dfce98 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1ab10f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -2871,7 +2877,7 @@ gdjs.NightCode.eventsList22 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x1dfce98(runtimeScene);
+gdjs.NightCode.userFunc0x1ab10f0(runtimeScene);
 
 }
 
@@ -2899,12 +2905,12 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.NightCode.userFunc0xf19528 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xbeac90 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const r = runtimeScene.getGame().getRenderer().getThreeRenderer();
 r.xr.setFramebufferScaleFactor(0.75);   // 1 = وضوح کامل؛ 0.6 تا 0.8 سبک‌تر
 };
-gdjs.NightCode.userFunc0x1be6198 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x10d5e00 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // === VR near/far fix (undo double division + bypass plugin's closure) ===
 var tr = runtimeScene.getGame().getRenderer().getThreeRenderer();
@@ -2932,7 +2938,7 @@ if (sess && !sess._vrNearFarFixed) {
     console.log('[VR Fix] near/far forced to', gdjs._webxrVrXrNear, '/', gdjs._webxrVrXrFar);
 }
 };
-gdjs.NightCode.userFunc0x188f620 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x14e05b8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const r  = runtimeScene.getGame().getRenderer().getThreeRenderer();
 const sc = runtimeScene.getLayer("").getRenderer().getThreeScene();
@@ -2956,7 +2962,7 @@ gdjs.NightCode.eventsList23 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0xf19528(runtimeScene);
+gdjs.NightCode.userFunc0xbeac90(runtimeScene);
 
 }
 
@@ -2964,7 +2970,7 @@ gdjs.NightCode.userFunc0xf19528(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1be6198(runtimeScene);
+gdjs.NightCode.userFunc0x10d5e00(runtimeScene);
 
 }
 
@@ -2972,7 +2978,7 @@ gdjs.NightCode.userFunc0x1be6198(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x188f620(runtimeScene);
+gdjs.NightCode.userFunc0x14e05b8(runtimeScene);
 
 }
 
@@ -2989,7 +2995,7 @@ gdjs.copyArray(runtimeScene.getObjects("Night"), gdjs.NightCode.GDNightObjects2)
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -3031,7 +3037,7 @@ gdjs.copyArray(runtimeScene.getObjects("Night"), gdjs.NightCode.GDNightObjects2)
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -3051,7 +3057,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24956180);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25158804);
 }
 }
 }
@@ -3133,7 +3139,7 @@ gdjs.copyArray(runtimeScene.getObjects("Night"), gdjs.NightCode.GDNightObjects2)
 if (!elseEventsChainSatisfied) {
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNightObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -3153,7 +3159,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12877516);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25162812);
 }
 }
 }
@@ -3188,7 +3194,7 @@ gdjs.copyArray(runtimeScene.getObjects("Engine_More2"), gdjs.NightCode.GDEngine_
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -3231,7 +3237,7 @@ gdjs.NightCode.GDMoreObjects2.length = 0;
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -3309,7 +3315,7 @@ gdjs.copyArray(gdjs.NightCode.GDMoreObjects2_1final, gdjs.NightCode.GDMoreObject
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(32680972);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25169660);
 }
 }
 }
@@ -3393,7 +3399,7 @@ gdjs.NightCode.GDMoreObjects2.length = 0;
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -3471,7 +3477,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEngine_9595More2Objects2.length;i<l;
 gdjs.NightCode.GDEngine_9595More2Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24189708);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25176100);
 }
 }
 }
@@ -3575,7 +3581,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 {gdjs.NightCode.GDEngine_9595More2Objects2_1final.length = 0;
@@ -3646,7 +3652,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33881036);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25239732);
 }
 }
 }
@@ -3684,7 +3690,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDEngine_95959595More2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 {gdjs.NightCode.GDEngine_9595More2Objects2_1final.length = 0;
@@ -3759,7 +3765,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(18436228);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25244228);
 }
 }
 }
@@ -3794,7 +3800,7 @@ gdjs.copyArray(runtimeScene.getObjects("More2"), gdjs.NightCode.GDMore2Objects2)
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -3836,7 +3842,7 @@ gdjs.copyArray(runtimeScene.getObjects("More5"), gdjs.NightCode.GDMore5Objects2)
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore5Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore5Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -3878,7 +3884,7 @@ gdjs.copyArray(runtimeScene.getObjects("More3"), gdjs.NightCode.GDMore3Objects2)
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore3Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore3Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -3920,7 +3926,7 @@ gdjs.copyArray(runtimeScene.getObjects("More4"), gdjs.NightCode.GDMore4Objects2)
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore4Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore4Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -3961,7 +3967,7 @@ gdjs.copyArray(runtimeScene.getObjects("More5"), gdjs.NightCode.GDMore5Objects2)
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore5Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore5Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -3987,7 +3993,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDMore5Objects2.length;i<l;++i) {
 gdjs.NightCode.GDMore5Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24312908);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25252652);
 }
 }
 }
@@ -4070,7 +4076,7 @@ gdjs.copyArray(runtimeScene.getObjects("More2"), gdjs.NightCode.GDMore2Objects2)
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore2Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore2Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4096,7 +4102,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDMore2Objects2.length;i<l;++i) {
 gdjs.NightCode.GDMore2Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(13251372);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25258148);
 }
 }
 }
@@ -4182,7 +4188,7 @@ gdjs.copyArray(runtimeScene.getObjects("More3"), gdjs.NightCode.GDMore3Objects2)
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore3Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore3Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4208,7 +4214,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDMore3Objects2.length;i<l;++i) {
 gdjs.NightCode.GDMore3Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29353444);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25262868);
 }
 }
 }
@@ -4323,7 +4329,7 @@ gdjs.copyArray(runtimeScene.getObjects("More4"), gdjs.NightCode.GDMore4Objects2)
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore4Objects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMore4Objects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4349,7 +4355,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDMore4Objects2.length;i<l;++i) {
 gdjs.NightCode.GDMore4Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33128844);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25180468);
 }
 }
 }
@@ -4432,7 +4438,7 @@ gdjs.copyArray(runtimeScene.getObjects("More"), gdjs.NightCode.GDMoreObjects2);
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -4474,7 +4480,7 @@ gdjs.copyArray(runtimeScene.getObjects("More"), gdjs.NightCode.GDMoreObjects2);
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4494,7 +4500,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDMoreObjects2.length;i<l;++i) {
 gdjs.NightCode.GDMoreObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25827612);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25254404);
 }
 }
 }
@@ -4563,7 +4569,7 @@ gdjs.copyArray(runtimeScene.getObjects("More"), gdjs.NightCode.GDMoreObjects2);
 if (!elseEventsChainSatisfied) {
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDMoreObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4593,7 +4599,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEroreObjects2.length;i<l;++i) {
 gdjs.NightCode.GDEroreObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(13171100);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25219364);
 }
 }
 }
@@ -4602,7 +4608,7 @@ isConditionTrue_0 = false;
 }
 if (!elseEventsChainSatisfied && isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDEroreObjects2 */
-{gdjs.evtTools.sound.playSound(runtimeScene, "028af6ff140e7c542165a7ad38c868b4283528e61e7ef4e6e22c1338de545701_Run_03.wav", false, 10, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "93a66379648984e7c67781f3480db427c1773692a954aa10972e33aa0e1e257a_Woosh 1.aac", false, 10, 1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDEroreObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDEroreObjects2[i].hide(false);
@@ -4629,7 +4635,7 @@ gdjs.copyArray(runtimeScene.getObjects("Ok"), gdjs.NightCode.GDOkObjects2);
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -4671,7 +4677,7 @@ gdjs.copyArray(runtimeScene.getObjects("No"), gdjs.NightCode.GDNoObjects2);
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNoObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNoObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -4713,7 +4719,7 @@ gdjs.copyArray(runtimeScene.getObjects("New"), gdjs.NightCode.GDNewObjects2);
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left"));
@@ -4754,7 +4760,7 @@ gdjs.copyArray(runtimeScene.getObjects("New"), gdjs.NightCode.GDNewObjects2);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4770,7 +4776,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDNewObjects2.length;i<l;++i) {
 gdjs.NightCode.GDNewObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24310684);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25191804);
 }
 }
 }
@@ -4886,7 +4892,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDNoObjects2.length;i<l;++i) {
 gdjs.NightCode.GDNoObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNoObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNoObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4902,7 +4908,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDNoObjects2.length;i<l;++i) {
 gdjs.NightCode.GDNoObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31761308);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25219796);
 }
 }
 }
@@ -4969,7 +4975,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDOkObjects2.length;i<l;++i) {
 gdjs.NightCode.GDOkObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects2Objects, runtimeScene, true, false);
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
@@ -4985,7 +4991,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDOkObjects2.length;i<l;++i) {
 gdjs.NightCode.GDOkObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20733660);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25205516);
 }
 }
 }
@@ -5054,7 +5060,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtsExt__WebXR__isWebXRSupported.func(runtimeScene, null);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20733892);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25195860);
 }
 }
 }
@@ -5074,7 +5080,7 @@ gdjs.NightCode.eventsList23(runtimeScene);} //End of subevents
 
 }
 
-};gdjs.NightCode.userFunc0x1bf8840 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1485b50 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -5090,7 +5096,7 @@ try {
   console.error("Load failed:", e);
 }
 };
-gdjs.NightCode.asyncCallback19003476 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25402620 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCode.GDRedTinySwordsPixelSliderObjects2);
 {for(var i = 0, len = gdjs.NightCode.GDRedTinySwordsPixelSliderObjects2.length ;i < len;++i) {
@@ -5103,7 +5109,7 @@ gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCo
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19003476, gdjs.NightCode.asyncCallback19003476);
+gdjs.NightCode.idToCallbackMap.set(25402620, gdjs.NightCode.asyncCallback25402620);
 gdjs.NightCode.eventsList25 = function(runtimeScene) {
 
 {
@@ -5113,7 +5119,7 @@ gdjs.NightCode.eventsList25 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback19003476(runtimeScene, asyncObjectsList)), 19003476, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback25402620(runtimeScene, asyncObjectsList)), 25402620, asyncObjectsList);
 }
 }
 
@@ -5125,7 +5131,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1)
 {
 
 
-gdjs.NightCode.userFunc0x1bf8840(runtimeScene);
+gdjs.NightCode.userFunc0x1485b50(runtimeScene);
 
 }
 
@@ -5145,13 +5151,13 @@ gdjs.NightCode.eventsList25(runtimeScene);} //End of subevents
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects1Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects1});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects1Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects1});
-gdjs.NightCode.asyncCallback10060188 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25407796 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10060188, gdjs.NightCode.asyncCallback10060188);
+gdjs.NightCode.idToCallbackMap.set(25407796, gdjs.NightCode.asyncCallback25407796);
 gdjs.NightCode.eventsList27 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5162,14 +5168,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), (runtimeScene) => (gdjs.NightCode.asyncCallback10060188(runtimeScene, asyncObjectsList)), 10060188, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(7), (runtimeScene) => (gdjs.NightCode.asyncCallback25407796(runtimeScene, asyncObjectsList)), 25407796, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback10061108 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25407428 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.tween.tweenNumberEffectPropertyTween(runtimeScene, "6am", 5, "", "ExponentialFog", "density", runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 7);
 }
@@ -5180,7 +5186,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.NightCode.eventsList27(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10061108, gdjs.NightCode.asyncCallback10061108);
+gdjs.NightCode.idToCallbackMap.set(25407428, gdjs.NightCode.asyncCallback25407428);
 gdjs.NightCode.eventsList28 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5191,14 +5197,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(300), (runtimeScene) => (gdjs.NightCode.asyncCallback10061108(runtimeScene, asyncObjectsList)), 10061108, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(300), (runtimeScene) => (gdjs.NightCode.asyncCallback25407428(runtimeScene, asyncObjectsList)), 25407428, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback10060364 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25407132 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Pipe_2"), gdjs.NightCode.GDPipe_95952Objects2);
 {for(var i = 0, len = gdjs.NightCode.GDPipe_95952Objects2.length ;i < len;++i) {
@@ -5210,7 +5216,7 @@ gdjs.copyArray(runtimeScene.getObjects("Pipe_2"), gdjs.NightCode.GDPipe_95952Obj
 gdjs.NightCode.eventsList28(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10060364, gdjs.NightCode.asyncCallback10060364);
+gdjs.NightCode.idToCallbackMap.set(25407132, gdjs.NightCode.asyncCallback25407132);
 gdjs.NightCode.eventsList29 = function(runtimeScene) {
 
 {
@@ -5220,14 +5226,14 @@ gdjs.NightCode.eventsList29 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback10060364(runtimeScene, asyncObjectsList)), 10060364, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25407132(runtimeScene, asyncObjectsList)), 25407132, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0x1006ed8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x922018 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -5247,13 +5253,13 @@ try {
   console.error("Save failed:", e);
 }
 };
-gdjs.NightCode.asyncCallback20749052 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25413284 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Night", false);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(20749052, gdjs.NightCode.asyncCallback20749052);
+gdjs.NightCode.idToCallbackMap.set(25413284, gdjs.NightCode.asyncCallback25413284);
 gdjs.NightCode.eventsList30 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5264,14 +5270,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.NightCode.asyncCallback20749052(runtimeScene, asyncObjectsList)), 20749052, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.NightCode.asyncCallback25413284(runtimeScene, asyncObjectsList)), 25413284, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback20751644 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25413188 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCode.GDRedTinySwordsPixelSliderObjects3);
 
@@ -5284,7 +5290,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("RedTinySwordsPixelSlider"), gdjs.Nig
 gdjs.NightCode.eventsList30(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(20751644, gdjs.NightCode.asyncCallback20751644);
+gdjs.NightCode.idToCallbackMap.set(25413188, gdjs.NightCode.asyncCallback25413188);
 gdjs.NightCode.eventsList31 = function(runtimeScene) {
 
 {
@@ -5295,20 +5301,20 @@ gdjs.NightCode.eventsList31 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDRedTinySwordsPixelSliderObjects1) asyncObjectsList.addObject("RedTinySwordsPixelSlider", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback20751644(runtimeScene, asyncObjectsList)), 20751644, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback25413188(runtimeScene, asyncObjectsList)), 25413188, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback19682852 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25417220 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Night", false);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19682852, gdjs.NightCode.asyncCallback19682852);
+gdjs.NightCode.idToCallbackMap.set(25417220, gdjs.NightCode.asyncCallback25417220);
 gdjs.NightCode.eventsList32 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5319,14 +5325,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(17), (runtimeScene) => (gdjs.NightCode.asyncCallback19682852(runtimeScene, asyncObjectsList)), 19682852, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(17), (runtimeScene) => (gdjs.NightCode.asyncCallback25417220(runtimeScene, asyncObjectsList)), 25417220, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback19681724 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25417148 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.tween.tweenNumberEffectPropertyTween(runtimeScene, "51", 0, "", "ExponentialFog", "density", runtimeScene.getGame().getNamedEasingsManager().resolve("easeInQuad", ""), 3);
 }
@@ -5337,7 +5343,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.NightCode.eventsList32(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19681724, gdjs.NightCode.asyncCallback19681724);
+gdjs.NightCode.idToCallbackMap.set(25417148, gdjs.NightCode.asyncCallback25417148);
 gdjs.NightCode.eventsList33 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5348,14 +5354,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback19681724(runtimeScene, asyncObjectsList)), 19681724, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25417148(runtimeScene, asyncObjectsList)), 25417148, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0x1d3b6e0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xf0b2c8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -5408,12 +5414,12 @@ gdjs.NightCode.eventsList33(runtimeScene, asyncObjectsList);} //End of subevents
 {
 
 
-gdjs.NightCode.userFunc0x1d3b6e0(runtimeScene);
+gdjs.NightCode.userFunc0xf0b2c8(runtimeScene);
 
 }
 
 
-};gdjs.NightCode.asyncCallback19680716 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25415764 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("body"), gdjs.NightCode.GDbodyObjects3);
 {for(var i = 0, len = gdjs.NightCode.GDbodyObjects3.length ;i < len;++i) {
@@ -5425,7 +5431,7 @@ gdjs.copyArray(runtimeScene.getObjects("body"), gdjs.NightCode.GDbodyObjects3);
 gdjs.NightCode.eventsList34(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19680716, gdjs.NightCode.asyncCallback19680716);
+gdjs.NightCode.idToCallbackMap.set(25415764, gdjs.NightCode.asyncCallback25415764);
 gdjs.NightCode.eventsList35 = function(runtimeScene) {
 
 {
@@ -5435,14 +5441,14 @@ gdjs.NightCode.eventsList35 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback19680716(runtimeScene, asyncObjectsList)), 19680716, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25415764(runtimeScene, asyncObjectsList)), 25415764, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback19683532 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25418612 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {runtimeScene.getGame().getVariables().getFromIndex(15).setBoolean(true);
 }
@@ -5450,7 +5456,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19683532, gdjs.NightCode.asyncCallback19683532);
+gdjs.NightCode.idToCallbackMap.set(25418612, gdjs.NightCode.asyncCallback25418612);
 gdjs.NightCode.eventsList36 = function(runtimeScene) {
 
 {
@@ -5460,7 +5466,7 @@ gdjs.NightCode.eventsList36 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(8), (runtimeScene) => (gdjs.NightCode.asyncCallback19683532(runtimeScene, asyncObjectsList)), 19683532, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(8), (runtimeScene) => (gdjs.NightCode.asyncCallback25418612(runtimeScene, asyncObjectsList)), 25418612, asyncObjectsList);
 }
 }
 
@@ -5496,7 +5502,7 @@ gdjs.copyArray(gdjs.NightCode.GDRedTinySwordsPixelSliderObjects1, gdjs.NightCode
 {
 
 
-gdjs.NightCode.userFunc0x1006ed8(runtimeScene);
+gdjs.NightCode.userFunc0x922018(runtimeScene);
 
 }
 
@@ -5553,7 +5559,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 2);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20752228);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25418500);
 }
 }
 if (!elseEventsChainSatisfied && isConditionTrue_0) {
@@ -5568,7 +5574,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.asyncCallback14474188 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25426676 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.sound.playSound(runtimeScene, "028af6ff140e7c542165a7ad38c868b4283528e61e7ef4e6e22c1338de545701_Run_03.wav", false, 10, 1);
 }
@@ -5576,7 +5582,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14474188, gdjs.NightCode.asyncCallback14474188);
+gdjs.NightCode.idToCallbackMap.set(25426676, gdjs.NightCode.asyncCallback25426676);
 gdjs.NightCode.eventsList38 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5587,14 +5593,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback14474188(runtimeScene, asyncObjectsList)), 14474188, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25426676(runtimeScene, asyncObjectsList)), 25426676, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback14472812 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25426180 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("posters"), gdjs.NightCode.GDpostersObjects3);
 
@@ -5607,7 +5613,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("posters"), gdjs.NightCode.GDpostersO
 gdjs.NightCode.eventsList38(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14472812, gdjs.NightCode.asyncCallback14472812);
+gdjs.NightCode.idToCallbackMap.set(25426180, gdjs.NightCode.asyncCallback25426180);
 gdjs.NightCode.eventsList39 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5619,14 +5625,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDpostersObjects2) asyncObjectsList.addObject("posters", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback14472812(runtimeScene, asyncObjectsList)), 14472812, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25426180(runtimeScene, asyncObjectsList)), 25426180, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback14472732 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25425988 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("posters"), gdjs.NightCode.GDpostersObjects2);
 
@@ -5639,7 +5645,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("posters"), gdjs.NightCode.GDpostersO
 gdjs.NightCode.eventsList39(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14472732, gdjs.NightCode.asyncCallback14472732);
+gdjs.NightCode.idToCallbackMap.set(25425988, gdjs.NightCode.asyncCallback25425988);
 gdjs.NightCode.eventsList40 = function(runtimeScene) {
 
 {
@@ -5650,7 +5656,7 @@ gdjs.NightCode.eventsList40 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDpostersObjects1) asyncObjectsList.addObject("posters", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(60, 450)), (runtimeScene) => (gdjs.NightCode.asyncCallback14472732(runtimeScene, asyncObjectsList)), 14472732, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(60, 450)), (runtimeScene) => (gdjs.NightCode.asyncCallback25425988(runtimeScene, asyncObjectsList)), 25425988, asyncObjectsList);
 }
 }
 
@@ -5757,7 +5763,7 @@ gdjs.NightCode.eventsList40(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.NightCode.asyncCallback14473644 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25429036 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("End1"), gdjs.NightCode.GDEnd1Objects3);
 
@@ -5769,7 +5775,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("End1"), gdjs.NightCode.GDEnd1Objects
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14473644, gdjs.NightCode.asyncCallback14473644);
+gdjs.NightCode.idToCallbackMap.set(25429036, gdjs.NightCode.asyncCallback25429036);
 gdjs.NightCode.eventsList42 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -5781,14 +5787,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEnd1Objects2) asyncObjectsList.addObject("End1", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.NightCode.asyncCallback14473644(runtimeScene, asyncObjectsList)), 14473644, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.NightCode.asyncCallback25429036(runtimeScene, asyncObjectsList)), 25429036, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback14475924 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25428356 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("End1"), gdjs.NightCode.GDEnd1Objects2);
 {for(var i = 0, len = gdjs.NightCode.GDEnd1Objects2.length ;i < len;++i) {
@@ -5802,7 +5808,7 @@ gdjs.copyArray(runtimeScene.getObjects("End1"), gdjs.NightCode.GDEnd1Objects2);
 gdjs.NightCode.eventsList42(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14475924, gdjs.NightCode.asyncCallback14475924);
+gdjs.NightCode.idToCallbackMap.set(25428356, gdjs.NightCode.asyncCallback25428356);
 gdjs.NightCode.eventsList43 = function(runtimeScene) {
 
 {
@@ -5812,7 +5818,7 @@ gdjs.NightCode.eventsList43 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback14475924(runtimeScene, asyncObjectsList)), 14475924, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25428356(runtimeScene, asyncObjectsList)), 25428356, asyncObjectsList);
 }
 }
 
@@ -5837,7 +5843,80 @@ gdjs.NightCode.eventsList43(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.NightCode.userFunc0x1c4c998 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.asyncCallback9904388 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtTools.sound.stopSoundOnChannel(runtimeScene, 242);
+}
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(9904388, gdjs.NightCode.asyncCallback9904388);
+gdjs.NightCode.eventsList45 = function(runtimeScene, asyncObjectsList) {
+
+{
+
+
+{
+const parentAsyncObjectsList = asyncObjectsList;
+{
+const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(20), (runtimeScene) => (gdjs.NightCode.asyncCallback9904388(runtimeScene, asyncObjectsList)), 9904388, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback20043412 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtTools.sound.pauseSoundOnChannel(runtimeScene, 242);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList45(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(20043412, gdjs.NightCode.asyncCallback20043412);
+gdjs.NightCode.eventsList46 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(100), (runtimeScene) => (gdjs.NightCode.asyncCallback20043412(runtimeScene, asyncObjectsList)), 20043412, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback17652988 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtTools.sound.playSoundOnChannel(runtimeScene, "Garble2.mp3", 243, false, 5, 1);
+}
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(17652988, gdjs.NightCode.asyncCallback17652988);
+gdjs.NightCode.eventsList47 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(45, 100)), (runtimeScene) => (gdjs.NightCode.asyncCallback17652988(runtimeScene, asyncObjectsList)), 17652988, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.userFunc0x1bfcfd8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "GoldFredBear_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -5856,7 +5935,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x14b6950 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x141c2b8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "FredBear_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -5875,7 +5954,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1465f38 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x141c380 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Bonnie_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -5894,7 +5973,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1cadc78 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x113fb30 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "SBonnie_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -5913,7 +5992,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x14d0c70 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x977760 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Endo_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -5932,7 +6011,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x13a35f0 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x9b4000 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Puppet_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -5951,7 +6030,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.asyncCallback19544164 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25447500 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
 }
@@ -5959,8 +6038,8 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19544164, gdjs.NightCode.asyncCallback19544164);
-gdjs.NightCode.eventsList45 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25447500, gdjs.NightCode.asyncCallback25447500);
+gdjs.NightCode.eventsList48 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -5970,24 +6049,24 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback19544164(runtimeScene, asyncObjectsList)), 19544164, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25447500(runtimeScene, asyncObjectsList)), 25447500, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback19543796 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25447892 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
 }
 
 { //Subevents
-gdjs.NightCode.eventsList45(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList48(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19543796, gdjs.NightCode.asyncCallback19543796);
-gdjs.NightCode.eventsList46 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25447892, gdjs.NightCode.asyncCallback25447892);
+gdjs.NightCode.eventsList49 = function(runtimeScene) {
 
 {
 
@@ -5996,14 +6075,14 @@ gdjs.NightCode.eventsList46 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback19543796(runtimeScene, asyncObjectsList)), 19543796, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25447892(runtimeScene, asyncObjectsList)), 25447892, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback31872628 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25451916 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
 }
@@ -6011,86 +6090,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(31872628, gdjs.NightCode.asyncCallback31872628);
-gdjs.NightCode.eventsList47 = function(runtimeScene, asyncObjectsList) {
-
-{
-
-
-{
-const parentAsyncObjectsList = asyncObjectsList;
-{
-const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
-asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback31872628(runtimeScene, asyncObjectsList)), 31872628, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.NightCode.asyncCallback31872372 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
-{gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList47(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.NightCode.localVariables.length = 0;
-}
-gdjs.NightCode.idToCallbackMap.set(31872372, gdjs.NightCode.asyncCallback31872372);
-gdjs.NightCode.eventsList48 = function(runtimeScene) {
-
-{
-
-
-{
-{
-const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback31872372(runtimeScene, asyncObjectsList)), 31872372, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.NightCode.asyncCallback11686876 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
-{runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
-}
-{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Night", false);
-}
-gdjs.NightCode.localVariables.length = 0;
-}
-gdjs.NightCode.idToCallbackMap.set(11686876, gdjs.NightCode.asyncCallback11686876);
-gdjs.NightCode.eventsList49 = function(runtimeScene, asyncObjectsList) {
-
-{
-
-
-{
-const parentAsyncObjectsList = asyncObjectsList;
-{
-const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
-asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback11686876(runtimeScene, asyncObjectsList)), 11686876, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.NightCode.asyncCallback11687772 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
-{gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList49(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.NightCode.localVariables.length = 0;
-}
-gdjs.NightCode.idToCallbackMap.set(11687772, gdjs.NightCode.asyncCallback11687772);
+gdjs.NightCode.idToCallbackMap.set(25451916, gdjs.NightCode.asyncCallback25451916);
 gdjs.NightCode.eventsList50 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -6101,14 +6101,93 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback11687772(runtimeScene, asyncObjectsList)), 11687772, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25451916(runtimeScene, asyncObjectsList)), 25451916, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList51 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25452308 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList50(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(25452308, gdjs.NightCode.asyncCallback25452308);
+gdjs.NightCode.eventsList51 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25452308(runtimeScene, asyncObjectsList)), 25452308, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback25458964 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
+}
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Night", false);
+}
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(25458964, gdjs.NightCode.asyncCallback25458964);
+gdjs.NightCode.eventsList52 = function(runtimeScene, asyncObjectsList) {
+
+{
+
+
+{
+const parentAsyncObjectsList = asyncObjectsList;
+{
+const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25458964(runtimeScene, asyncObjectsList)), 25458964, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback25459284 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList52(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(25459284, gdjs.NightCode.asyncCallback25459284);
+gdjs.NightCode.eventsList53 = function(runtimeScene, asyncObjectsList) {
+
+{
+
+
+{
+const parentAsyncObjectsList = asyncObjectsList;
+{
+const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25459284(runtimeScene, asyncObjectsList)), 25459284, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.eventsList54 = function(runtimeScene, asyncObjectsList) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -6275,7 +6354,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects5_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11685148);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25457124);
 }
 }
 }
@@ -6303,7 +6382,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList50(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList53(runtimeScene, asyncObjectsList);} //End of subevents
 elseEventsChainSatisfied = true;
 }
 
@@ -6327,7 +6406,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects4.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11683580);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25460436);
 }
 }
 if (!elseEventsChainSatisfied && isConditionTrue_0) {
@@ -6343,15 +6422,15 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.asyncCallback11683020 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25455452 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList51(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList54(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(11683020, gdjs.NightCode.asyncCallback11683020);
-gdjs.NightCode.eventsList52 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25455452, gdjs.NightCode.asyncCallback25455452);
+gdjs.NightCode.eventsList55 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -6367,24 +6446,24 @@ asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 /* Don't save GoldFredBear_JS as it will be provided by the parent asyncObjectsList. */
 /* Don't save Puppet_JS as it will be provided by the parent asyncObjectsList. */
 /* Don't save SBonnie_JS as it will be provided by the parent asyncObjectsList. */
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.5), (runtimeScene) => (gdjs.NightCode.asyncCallback11683020(runtimeScene, asyncObjectsList)), 11683020, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25455452(runtimeScene, asyncObjectsList)), 25455452, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback31870172 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25455380 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.sound.playSound(runtimeScene, "Sound_2026_10_21_22_43.mp3", false, 15, 4.5);
 }
 
 { //Subevents
-gdjs.NightCode.eventsList52(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList55(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(31870172, gdjs.NightCode.asyncCallback31870172);
-gdjs.NightCode.eventsList53 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25455380, gdjs.NightCode.asyncCallback25455380);
+gdjs.NightCode.eventsList56 = function(runtimeScene) {
 
 {
 
@@ -6399,14 +6478,14 @@ for (const obj of gdjs.NightCode.GDFredBear_9595JSObjects2) asyncObjectsList.add
 for (const obj of gdjs.NightCode.GDGoldFredBear_9595JSObjects2) asyncObjectsList.addObject("GoldFredBear_JS", obj);
 for (const obj of gdjs.NightCode.GDPuppet_9595JSObjects2) asyncObjectsList.addObject("Puppet_JS", obj);
 for (const obj of gdjs.NightCode.GDSBonnie_9595JSObjects2) asyncObjectsList.addObject("SBonnie_JS", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.5), (runtimeScene) => (gdjs.NightCode.asyncCallback31870172(runtimeScene, asyncObjectsList)), 31870172, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25455380(runtimeScene, asyncObjectsList)), 25455380, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback23021100 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25464500 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
 }
@@ -6414,8 +6493,8 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(23021100, gdjs.NightCode.asyncCallback23021100);
-gdjs.NightCode.eventsList54 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25464500, gdjs.NightCode.asyncCallback25464500);
+gdjs.NightCode.eventsList57 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -6425,24 +6504,24 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback23021100(runtimeScene, asyncObjectsList)), 23021100, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25464500(runtimeScene, asyncObjectsList)), 25464500, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback23021532 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25464916 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
 }
 
 { //Subevents
-gdjs.NightCode.eventsList54(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList57(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(23021532, gdjs.NightCode.asyncCallback23021532);
-gdjs.NightCode.eventsList55 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25464916, gdjs.NightCode.asyncCallback25464916);
+gdjs.NightCode.eventsList58 = function(runtimeScene) {
 
 {
 
@@ -6451,14 +6530,14 @@ gdjs.NightCode.eventsList55 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback23021532(runtimeScene, asyncObjectsList)), 23021532, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25464916(runtimeScene, asyncObjectsList)), 25464916, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback14154356 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25469156 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
 }
@@ -6466,8 +6545,8 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14154356, gdjs.NightCode.asyncCallback14154356);
-gdjs.NightCode.eventsList56 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25469156, gdjs.NightCode.asyncCallback25469156);
+gdjs.NightCode.eventsList59 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -6477,24 +6556,24 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback14154356(runtimeScene, asyncObjectsList)), 14154356, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25469156(runtimeScene, asyncObjectsList)), 25469156, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback14153916 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25469452 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
 }
 
 { //Subevents
-gdjs.NightCode.eventsList56(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList59(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14153916, gdjs.NightCode.asyncCallback14153916);
-gdjs.NightCode.eventsList57 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25469452, gdjs.NightCode.asyncCallback25469452);
+gdjs.NightCode.eventsList60 = function(runtimeScene) {
 
 {
 
@@ -6503,14 +6582,14 @@ gdjs.NightCode.eventsList57 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback14153916(runtimeScene, asyncObjectsList)), 14153916, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25469452(runtimeScene, asyncObjectsList)), 25469452, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback13702900 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25473356 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {runtimeScene.getGame().getVariables().getFromIndex(10).setNumber(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(13)));
 }
@@ -6518,88 +6597,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(13702900, gdjs.NightCode.asyncCallback13702900);
-gdjs.NightCode.eventsList58 = function(runtimeScene, asyncObjectsList) {
-
-{
-
-
-{
-const parentAsyncObjectsList = asyncObjectsList;
-{
-const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
-asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback13702900(runtimeScene, asyncObjectsList)), 13702900, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.NightCode.asyncCallback13702524 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
-{gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList58(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.NightCode.localVariables.length = 0;
-}
-gdjs.NightCode.idToCallbackMap.set(13702524, gdjs.NightCode.asyncCallback13702524);
-gdjs.NightCode.eventsList59 = function(runtimeScene) {
-
-{
-
-
-{
-{
-const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.5), (runtimeScene) => (gdjs.NightCode.asyncCallback13702524(runtimeScene, asyncObjectsList)), 13702524, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.NightCode.asyncCallback29705092 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.0013);
-}
-gdjs.NightCode.localVariables.length = 0;
-}
-gdjs.NightCode.idToCallbackMap.set(29705092, gdjs.NightCode.asyncCallback29705092);
-gdjs.NightCode.eventsList60 = function(runtimeScene, asyncObjectsList) {
-
-{
-
-
-{
-const parentAsyncObjectsList = asyncObjectsList;
-{
-const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
-asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(10), (runtimeScene) => (gdjs.NightCode.asyncCallback29705092(runtimeScene, asyncObjectsList)), 29705092, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.NightCode.asyncCallback29704900 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
-gdjs.copyArray(asyncObjectsList.getObjects("Puppet_JS"), gdjs.NightCode.GDPuppet_9595JSObjects5);
-
-{for(var i = 0, len = gdjs.NightCode.GDPuppet_9595JSObjects5.length ;i < len;++i) {
-    gdjs.NightCode.GDPuppet_9595JSObjects5[i].hide();
-}
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList60(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.NightCode.localVariables.length = 0;
-}
-gdjs.NightCode.idToCallbackMap.set(29704900, gdjs.NightCode.asyncCallback29704900);
+gdjs.NightCode.idToCallbackMap.set(25473356, gdjs.NightCode.asyncCallback25473356);
 gdjs.NightCode.eventsList61 = function(runtimeScene, asyncObjectsList) {
 
 {
@@ -6610,15 +6608,96 @@ const parentAsyncObjectsList = asyncObjectsList;
 {
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25473356(runtimeScene, asyncObjectsList)), 25473356, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback25472828 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtsExt__WebXR__endImmersiveSession.func(runtimeScene, null);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList61(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(25472828, gdjs.NightCode.asyncCallback25472828);
+gdjs.NightCode.eventsList62 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25472828(runtimeScene, asyncObjectsList)), 25472828, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback25479092 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.0013);
+}
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(25479092, gdjs.NightCode.asyncCallback25479092);
+gdjs.NightCode.eventsList63 = function(runtimeScene, asyncObjectsList) {
+
+{
+
+
+{
+const parentAsyncObjectsList = asyncObjectsList;
+{
+const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(10), (runtimeScene) => (gdjs.NightCode.asyncCallback25479092(runtimeScene, asyncObjectsList)), 25479092, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.NightCode.asyncCallback25478628 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("Puppet_JS"), gdjs.NightCode.GDPuppet_9595JSObjects5);
+
+{for(var i = 0, len = gdjs.NightCode.GDPuppet_9595JSObjects5.length ;i < len;++i) {
+    gdjs.NightCode.GDPuppet_9595JSObjects5[i].hide();
+}
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList63(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.localVariables.length = 0;
+}
+gdjs.NightCode.idToCallbackMap.set(25478628, gdjs.NightCode.asyncCallback25478628);
+gdjs.NightCode.eventsList64 = function(runtimeScene, asyncObjectsList) {
+
+{
+
+
+{
+const parentAsyncObjectsList = asyncObjectsList;
+{
+const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppet_9595JSObjects4) asyncObjectsList.addObject("Puppet_JS", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback29704900(runtimeScene, asyncObjectsList)), 29704900, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25478628(runtimeScene, asyncObjectsList)), 25478628, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback29704084 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25478212 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Puppet_JS"), gdjs.NightCode.GDPuppet_9595JSObjects4);
 
@@ -6630,11 +6709,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Puppet_JS"), gdjs.NightCode.GDPuppet
 }
 
 { //Subevents
-gdjs.NightCode.eventsList61(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList64(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(29704084, gdjs.NightCode.asyncCallback29704084);
-gdjs.NightCode.eventsList62 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25478212, gdjs.NightCode.asyncCallback25478212);
+gdjs.NightCode.eventsList65 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -6645,24 +6724,24 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 /* Don't save Puppet_JS as it will be provided by the parent asyncObjectsList. */
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback29704084(runtimeScene, asyncObjectsList)), 29704084, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25478212(runtimeScene, asyncObjectsList)), 25478212, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback29703796 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25477852 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 {gdjs.evtTools.sound.playSound(runtimeScene, "Sound_2026_10_18_14_59.mp3", false, 100, 1);
 }
 
 { //Subevents
-gdjs.NightCode.eventsList62(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList65(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(29703796, gdjs.NightCode.asyncCallback29703796);
-gdjs.NightCode.eventsList63 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25477852, gdjs.NightCode.asyncCallback25477852);
+gdjs.NightCode.eventsList66 = function(runtimeScene) {
 
 {
 
@@ -6672,14 +6751,14 @@ gdjs.NightCode.eventsList63 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppet_9595JSObjects2) asyncObjectsList.addObject("Puppet_JS", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback29703796(runtimeScene, asyncObjectsList)), 29703796, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.NightCode.asyncCallback25477852(runtimeScene, asyncObjectsList)), 25477852, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0x1cd6890 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xdbfe80 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -6688,12 +6767,12 @@ try {
   console.error("Reset failed:", e);
 }
 };
-gdjs.NightCode.eventsList64 = function(runtimeScene) {
+gdjs.NightCode.eventsList67 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0x1cd6890(runtimeScene);
+gdjs.NightCode.userFunc0xdbfe80(runtimeScene);
 
 }
 
@@ -6721,12 +6800,12 @@ gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCo
 }
 
 
-};gdjs.NightCode.eventsList65 = function(runtimeScene) {
+};gdjs.NightCode.eventsList68 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0x1c4c998(runtimeScene);
+gdjs.NightCode.userFunc0x1bfcfd8(runtimeScene);
 
 }
 
@@ -6734,7 +6813,7 @@ gdjs.NightCode.userFunc0x1c4c998(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x14b6950(runtimeScene);
+gdjs.NightCode.userFunc0x141c2b8(runtimeScene);
 
 }
 
@@ -6742,7 +6821,7 @@ gdjs.NightCode.userFunc0x14b6950(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1465f38(runtimeScene);
+gdjs.NightCode.userFunc0x141c380(runtimeScene);
 
 }
 
@@ -6750,7 +6829,7 @@ gdjs.NightCode.userFunc0x1465f38(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1cadc78(runtimeScene);
+gdjs.NightCode.userFunc0x113fb30(runtimeScene);
 
 }
 
@@ -6758,7 +6837,7 @@ gdjs.NightCode.userFunc0x1cadc78(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x14d0c70(runtimeScene);
+gdjs.NightCode.userFunc0x977760(runtimeScene);
 
 }
 
@@ -6766,7 +6845,7 @@ gdjs.NightCode.userFunc0x14d0c70(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x13a35f0(runtimeScene);
+gdjs.NightCode.userFunc0x9b4000(runtimeScene);
 
 }
 
@@ -6919,7 +6998,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(34294012);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25445524);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -6951,7 +7030,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList46(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList49(runtimeScene);} //End of subevents
 }
 
 }
@@ -7105,7 +7184,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19541812);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25449948);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -7137,7 +7216,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList48(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList51(runtimeScene);} //End of subevents
 }
 
 }
@@ -7291,7 +7370,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31871276);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25454284);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -7304,7 +7383,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList53(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList56(runtimeScene);} //End of subevents
 }
 
 }
@@ -7468,7 +7547,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23023540);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25462780);
 }
 }
 }
@@ -7497,7 +7576,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList55(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList58(runtimeScene);} //End of subevents
 }
 
 }
@@ -7651,7 +7730,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14151532);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25467004);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -7683,7 +7762,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList57(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList60(runtimeScene);} //End of subevents
 }
 
 }
@@ -7837,7 +7916,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(13700260);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25471444);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -7869,7 +7948,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList59(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList62(runtimeScene);} //End of subevents
 }
 
 }
@@ -8023,7 +8102,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects2_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(13704532);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25475724);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -8051,7 +8130,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList63(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList66(runtimeScene);} //End of subevents
 }
 
 }
@@ -8183,7 +8262,7 @@ gdjs.copyArray(gdjs.NightCode.GDSBonnie_9595JSObjects1_1final, gdjs.NightCode.GD
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29707500);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25480604);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -8194,15 +8273,17 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList64(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList67(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList66 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList69 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8226,7 +8307,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8243,7 +8324,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8254,9 +8335,11 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList67 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList70 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8280,7 +8363,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8297,7 +8380,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8308,9 +8391,11 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList68 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList71 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8334,7 +8419,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8351,7 +8436,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8362,9 +8447,11 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList69 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList72 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8388,7 +8475,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8405,7 +8492,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8416,9 +8503,11 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList70 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList73 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8442,7 +8531,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8459,7 +8548,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8470,9 +8559,11 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList71 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList74 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8496,7 +8587,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8513,7 +8604,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8524,9 +8615,11 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
-gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects2});
-gdjs.NightCode.eventsList72 = function(runtimeScene) {
+};gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
+gdjs.NightCode.eventsList75 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -8550,7 +8643,7 @@ gdjs.NightCode.GDbuttonObjects3.length = k;
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects3 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects3.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Animation").setAnimationName("ToggleOn");
+    gdjs.NightCode.GDbuttonObjects3[i].getBehavior("Scale").setScale(1.1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8567,7 +8660,7 @@ let isConditionTrue_0 = false;
 if (!elseEventsChainSatisfied) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
-    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Animation").setAnimationName("ToggleOff");
+    gdjs.NightCode.GDbuttonObjects2[i].getBehavior("Scale").setScale(1);
 }
 }
 elseEventsChainSatisfied = true;
@@ -8578,12 +8671,15 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.eventsList73 = function(runtimeScene) {
+};gdjs.NightCode.eventsList76 = function(runtimeScene) {
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
 gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
@@ -8597,126 +8693,59 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
 gdjs.NightCode.GDbuttonObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(17706868);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25483812);
 }
 }
 }
 if (isConditionTrue_0) {
 {runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(1);
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList66(runtimeScene);} //End of subevents
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
-gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 2 ) {
-        isConditionTrue_0 = true;
-        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
-        ++k;
-    }
-}
-gdjs.NightCode.GDbuttonObjects2.length = k;
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(17703740);
-}
-}
-}
-if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(2);
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList67(runtimeScene);} //End of subevents
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
-gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 3 ) {
-        isConditionTrue_0 = true;
-        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
-        ++k;
-    }
-}
-gdjs.NightCode.GDbuttonObjects2.length = k;
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33123980);
-}
-}
-}
-if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(3);
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
-}
-
-{ //Subevents
-gdjs.NightCode.eventsList68(runtimeScene);} //End of subevents
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
-gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 4 ) {
-        isConditionTrue_0 = true;
-        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
-        ++k;
-    }
-}
-gdjs.NightCode.GDbuttonObjects2.length = k;
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16965100);
-}
-}
-}
-if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(4);
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
 }
@@ -8730,13 +8759,16 @@ gdjs.NightCode.eventsList69(runtimeScene);} //End of subevents
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
 gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 5 ) {
+    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 2 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
         ++k;
@@ -8745,15 +8777,59 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
 gdjs.NightCode.GDbuttonObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16968844);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25486660);
 }
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(5);
+{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(2);
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
 }
@@ -8767,13 +8843,16 @@ gdjs.NightCode.eventsList70(runtimeScene);} //End of subevents
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
 gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 6 ) {
+    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 3 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
         ++k;
@@ -8782,15 +8861,59 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
 gdjs.NightCode.GDbuttonObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(13307116);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25489484);
 }
 }
 }
 if (isConditionTrue_0) {
-{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(6);
+{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(3);
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
 }
@@ -8804,8 +8927,263 @@ gdjs.NightCode.eventsList71(runtimeScene);} //End of subevents
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects2);
 gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
+    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 4 ) {
+        isConditionTrue_0 = true;
+        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
+        ++k;
+    }
+}
+gdjs.NightCode.GDbuttonObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25492348);
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(4);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList72(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
+    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 5 ) {
+        isConditionTrue_0 = true;
+        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
+        ++k;
+    }
+}
+gdjs.NightCode.GDbuttonObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25495180);
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(5);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList73(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
+    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) == 6 ) {
+        isConditionTrue_0 = true;
+        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
+        ++k;
+    }
+}
+gdjs.NightCode.GDbuttonObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25497612);
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(7).setNumber(6);
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList74(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+gdjs.NightCode.GDL_9595HandObjects2.length = 0;
+
+gdjs.NightCode.GDR_9595HandObjects2.length = 0;
+
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
@@ -8819,10 +9197,54 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
 gdjs.NightCode.GDbuttonObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects2Objects, false, runtimeScene, false);
+{gdjs.NightCode.GDL_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDR_9595HandObjects2_1final.length = 0;
+gdjs.NightCode.GDbuttonObjects2_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDL_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDL_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDL_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDL_9595HandObjects2_1final.push(gdjs.NightCode.GDL_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("R_Hand"), gdjs.NightCode.GDR_9595HandObjects3);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2, gdjs.NightCode.GDbuttonObjects3);
+
+isConditionTrue_1 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects, gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects, false, runtimeScene, false);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDR_9595HandObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDR_9595HandObjects2_1final.indexOf(gdjs.NightCode.GDR_9595HandObjects3[j]) === -1 )
+            gdjs.NightCode.GDR_9595HandObjects2_1final.push(gdjs.NightCode.GDR_9595HandObjects3[j]);
+    }
+    for (let j = 0, jLen = gdjs.NightCode.GDbuttonObjects3.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDbuttonObjects2_1final.indexOf(gdjs.NightCode.GDbuttonObjects3[j]) === -1 )
+            gdjs.NightCode.GDbuttonObjects2_1final.push(gdjs.NightCode.GDbuttonObjects3[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDL_9595HandObjects2_1final, gdjs.NightCode.GDL_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDR_9595HandObjects2_1final, gdjs.NightCode.GDR_9595HandObjects2);
+gdjs.copyArray(gdjs.NightCode.GDbuttonObjects2_1final, gdjs.NightCode.GDbuttonObjects2);
+}
+}
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(13309700);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25501004);
 }
 }
 }
@@ -8833,7 +9255,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList72(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList75(runtimeScene);} //End of subevents
 }
 
 }
@@ -9213,7 +9635,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x189d590 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xd25f18 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ====== تنظیمات ======
 const TRACKER = "GSPM";
@@ -9289,7 +9711,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDBonnie_95959595SmlObjects3Objects
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDBonnie_95959595SmlObjects3Objects = Hashtable.newFrom({"Bonnie_Sml": gdjs.NightCode.GDBonnie_9595SmlObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects3Objects = Hashtable.newFrom({"L_Hand2": gdjs.NightCode.GDL_9595Hand2Objects3});
-gdjs.NightCode.asyncCallback17186684 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25528844 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Bonnie_Sml"), gdjs.NightCode.GDBonnie_9595SmlObjects3);
 
@@ -9299,8 +9721,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Bonnie_Sml"), gdjs.NightCode.GDBonni
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(17186684, gdjs.NightCode.asyncCallback17186684);
-gdjs.NightCode.eventsList74 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25528844, gdjs.NightCode.asyncCallback25528844);
+gdjs.NightCode.eventsList77 = function(runtimeScene) {
 
 {
 
@@ -9310,7 +9732,7 @@ gdjs.NightCode.eventsList74 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBonnie_9595SmlObjects2) asyncObjectsList.addObject("Bonnie_Sml", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback17186684(runtimeScene, asyncObjectsList)), 17186684, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback25528844(runtimeScene, asyncObjectsList)), 25528844, asyncObjectsList);
 }
 }
 
@@ -9325,7 +9747,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDBear_95959595SmlObjects3Objects =
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDBear_95959595SmlObjects3Objects = Hashtable.newFrom({"Bear_Sml": gdjs.NightCode.GDBear_9595SmlObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects3Objects = Hashtable.newFrom({"L_Hand2": gdjs.NightCode.GDL_9595Hand2Objects3});
-gdjs.NightCode.asyncCallback22149468 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25535100 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Bear_Sml"), gdjs.NightCode.GDBear_9595SmlObjects3);
 
@@ -9335,8 +9757,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Bear_Sml"), gdjs.NightCode.GDBear_95
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(22149468, gdjs.NightCode.asyncCallback22149468);
-gdjs.NightCode.eventsList75 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25535100, gdjs.NightCode.asyncCallback25535100);
+gdjs.NightCode.eventsList78 = function(runtimeScene) {
 
 {
 
@@ -9346,7 +9768,7 @@ gdjs.NightCode.eventsList75 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBear_9595SmlObjects2) asyncObjectsList.addObject("Bear_Sml", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback22149468(runtimeScene, asyncObjectsList)), 22149468, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback25535100(runtimeScene, asyncObjectsList)), 25535100, asyncObjectsList);
 }
 }
 
@@ -9361,7 +9783,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDCassette_95959595PlayerObjects3Ob
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDCassette_95959595PlayerObjects3Objects = Hashtable.newFrom({"Cassette_Player": gdjs.NightCode.GDCassette_9595PlayerObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects3Objects = Hashtable.newFrom({"L_Hand2": gdjs.NightCode.GDL_9595Hand2Objects3});
-gdjs.NightCode.asyncCallback22148844 = function (runtimeScene, asyncObjectsList) {
+gdjs.NightCode.asyncCallback25537452 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Cassette_Player"), gdjs.NightCode.GDCassette_9595PlayerObjects3);
 
@@ -9371,8 +9793,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Cassette_Player"), gdjs.NightCode.GD
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(22148844, gdjs.NightCode.asyncCallback22148844);
-gdjs.NightCode.eventsList76 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25537452, gdjs.NightCode.asyncCallback25537452);
+gdjs.NightCode.eventsList79 = function(runtimeScene) {
 
 {
 
@@ -9382,7 +9804,7 @@ gdjs.NightCode.eventsList76 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDCassette_9595PlayerObjects2) asyncObjectsList.addObject("Cassette_Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback22148844(runtimeScene, asyncObjectsList)), 22148844, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.NightCode.asyncCallback25537452(runtimeScene, asyncObjectsList)), 25537452, asyncObjectsList);
 }
 }
 
@@ -9405,7 +9827,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDD2Objects3Objects = Hashtable.new
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595HandObjects3Objects = Hashtable.newFrom({"R_Hand": gdjs.NightCode.GDR_9595HandObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDD2Objects3Objects = Hashtable.newFrom({"D2": gdjs.NightCode.GDD2Objects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects3Objects = Hashtable.newFrom({"L_Hand": gdjs.NightCode.GDL_9595HandObjects3});
-gdjs.NightCode.eventsList77 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.eventsList80 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -9436,7 +9858,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects3.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(34299636);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25553172);
 }
 }
 }
@@ -9448,15 +9870,15 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback34298868 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25552636 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList77(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList80(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(34298868, gdjs.NightCode.asyncCallback34298868);
-gdjs.NightCode.eventsList78 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25552636, gdjs.NightCode.asyncCallback25552636);
+gdjs.NightCode.eventsList81 = function(runtimeScene) {
 
 {
 
@@ -9467,14 +9889,14 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDdoorObjects2) asyncObjectsList.addObject("door", obj);
 for (const obj of gdjs.NightCode.GDdoor2Objects2) asyncObjectsList.addObject("door2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3.5), (runtimeScene) => (gdjs.NightCode.asyncCallback34298868(runtimeScene, asyncObjectsList)), 34298868, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25552636(runtimeScene, asyncObjectsList)), 25552636, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList79 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList82 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -9493,7 +9915,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPortable_9595GeneratorObjects3.lengt
 gdjs.NightCode.GDPortable_9595GeneratorObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(34298252);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25555084);
 }
 }
 if (isConditionTrue_0) {
@@ -9504,15 +9926,15 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback34296900 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25554564 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList79(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList82(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(34296900, gdjs.NightCode.asyncCallback34296900);
-gdjs.NightCode.eventsList80 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25554564, gdjs.NightCode.asyncCallback25554564);
+gdjs.NightCode.eventsList83 = function(runtimeScene) {
 
 {
 
@@ -9522,14 +9944,14 @@ gdjs.NightCode.eventsList80 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPortable_9595GeneratorObjects2) asyncObjectsList.addObject("Portable_Generator", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(15), (runtimeScene) => (gdjs.NightCode.asyncCallback34296900(runtimeScene, asyncObjectsList)), 34296900, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(15), (runtimeScene) => (gdjs.NightCode.asyncCallback25554564(runtimeScene, asyncObjectsList)), 25554564, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList81 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList84 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -9548,7 +9970,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPortable_9595GeneratorObjects3.lengt
 gdjs.NightCode.GDPortable_9595GeneratorObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14950100);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25557036);
 }
 }
 if (isConditionTrue_0) {
@@ -9603,15 +10025,15 @@ gdjs.copyArray(runtimeScene.getObjects("door2"), gdjs.NightCode.GDdoor2Objects3)
 }
 
 
-};gdjs.NightCode.asyncCallback14948324 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25556524 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList81(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList84(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14948324, gdjs.NightCode.asyncCallback14948324);
-gdjs.NightCode.eventsList82 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25556524, gdjs.NightCode.asyncCallback25556524);
+gdjs.NightCode.eventsList85 = function(runtimeScene) {
 
 {
 
@@ -9621,14 +10043,14 @@ gdjs.NightCode.eventsList82 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPortable_9595GeneratorObjects2) asyncObjectsList.addObject("Portable_Generator", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(25), (runtimeScene) => (gdjs.NightCode.asyncCallback14948324(runtimeScene, asyncObjectsList)), 14948324, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(25), (runtimeScene) => (gdjs.NightCode.asyncCallback25556524(runtimeScene, asyncObjectsList)), 25556524, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList83 = function(runtimeScene) {
+};gdjs.NightCode.eventsList86 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -9636,7 +10058,7 @@ let elseEventsChainSatisfied = false;
 {
 
 
-gdjs.NightCode.userFunc0x189d590(runtimeScene);
+gdjs.NightCode.userFunc0xd25f18(runtimeScene);
 
 }
 
@@ -10013,7 +10435,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList74(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList77(runtimeScene);} //End of subevents
 }
 
 }
@@ -10123,7 +10545,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList75(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList78(runtimeScene);} //End of subevents
 }
 
 }
@@ -10239,7 +10661,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList76(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList79(runtimeScene);} //End of subevents
 }
 
 }
@@ -10322,7 +10744,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDD1Objects2.length;i<l;++i) {
 gdjs.NightCode.GDD1Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19079452);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25539164);
 }
 }
 }
@@ -10429,7 +10851,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDD1Objects2.length;i<l;++i) {
 gdjs.NightCode.GDD1Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19080012);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25542380);
 }
 }
 }
@@ -10536,7 +10958,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDD2Objects2.length;i<l;++i) {
 gdjs.NightCode.GDD2Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19519676);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25545164);
 }
 }
 }
@@ -10643,7 +11065,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDD2Objects2.length;i<l;++i) {
 gdjs.NightCode.GDD2Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19080732);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25549172);
 }
 }
 }
@@ -10729,7 +11151,7 @@ gdjs.copyArray(gdjs.NightCode.GDdoor2Objects2_1final, gdjs.NightCode.GDdoor2Obje
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(34296732);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25551492);
 }
 }
 if (isConditionTrue_0) {
@@ -10770,7 +11192,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects2.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(34297836);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25551660);
 }
 }
 }
@@ -10782,7 +11204,7 @@ gdjs.copyArray(runtimeScene.getObjects("Portable_Generator"), gdjs.NightCode.GDP
 }
 
 { //Subevents
-gdjs.NightCode.eventsList78(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList81(runtimeScene);} //End of subevents
 }
 
 }
@@ -10804,13 +11226,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPortable_9595GeneratorObjects2.lengt
 gdjs.NightCode.GDPortable_9595GeneratorObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(34296028);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25553940);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList80(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList83(runtimeScene);} //End of subevents
 }
 
 }
@@ -10832,13 +11254,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPortable_9595GeneratorObjects2.lengt
 gdjs.NightCode.GDPortable_9595GeneratorObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14947948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25556260);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList82(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList85(runtimeScene);} //End of subevents
 }
 
 }
@@ -11169,7 +11591,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.userFunc0x1549a88 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xf87208 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const list = runtimeScene.getObjects("gas_mask");
 if (!list || list.length === 0) return;
@@ -11187,7 +11609,7 @@ m._lx = x; m._ly = y; m._lz = z; // موقعیت فریم قبل، روی خود
 
 m.getVariables().get("moved").setNumber(moved ? 1 : 0);
 };
-gdjs.NightCode.userFunc0x19ad540 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xafc490 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // جهت شنونده = چرخش gas_mask (هر فریم)
 const list = runtimeScene.getObjects("gas_mask");
@@ -11217,7 +11639,7 @@ const uz = cb * ca;
 
 Howler.orientation(fx, fy, fz, ux, uy, uz);
 };
-gdjs.NightCode.eventsList84 = function(runtimeScene) {
+gdjs.NightCode.eventsList87 = function(runtimeScene) {
 
 {
 
@@ -11248,7 +11670,7 @@ gdjs.copyArray(runtimeScene.getObjects("flash_light"), gdjs.NightCode.GDflash_95
 }
 
 
-};gdjs.NightCode.eventsList85 = function(runtimeScene) {
+};gdjs.NightCode.eventsList88 = function(runtimeScene) {
 
 {
 
@@ -11279,7 +11701,7 @@ gdjs.copyArray(runtimeScene.getObjects("flash_light"), gdjs.NightCode.GDflash_95
 }
 
 
-};gdjs.NightCode.eventsList86 = function(runtimeScene) {
+};gdjs.NightCode.eventsList89 = function(runtimeScene) {
 
 {
 
@@ -11350,7 +11772,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595Hand3Objects2Objects = 
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDLeather_95959595Cleaner_95959595CanObjects2Objects = Hashtable.newFrom({"Leather_Cleaner_Can": gdjs.NightCode.GDLeather_9595Cleaner_9595CanObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects2Objects = Hashtable.newFrom({"L_Hand2": gdjs.NightCode.GDL_9595Hand2Objects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDLeather_95959595Cleaner_95959595CanObjects2Objects = Hashtable.newFrom({"Leather_Cleaner_Can": gdjs.NightCode.GDLeather_9595Cleaner_9595CanObjects2});
-gdjs.NightCode.eventsList87 = function(runtimeScene) {
+gdjs.NightCode.eventsList90 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -11358,7 +11780,7 @@ let elseEventsChainSatisfied = false;
 {
 
 
-gdjs.NightCode.userFunc0x1549a88(runtimeScene);
+gdjs.NightCode.userFunc0xf87208(runtimeScene);
 
 }
 
@@ -11366,7 +11788,7 @@ gdjs.NightCode.userFunc0x1549a88(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x19ad540(runtimeScene);
+gdjs.NightCode.userFunc0xafc490(runtimeScene);
 
 }
 
@@ -11523,7 +11945,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList84(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList87(runtimeScene);} //End of subevents
 elseEventsChainSatisfied = true;
 }
 
@@ -11682,7 +12104,7 @@ if (!elseEventsChainSatisfied && isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList85(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList88(runtimeScene);} //End of subevents
 elseEventsChainSatisfied = true;
 }
 }
@@ -11842,7 +12264,7 @@ if (!elseEventsChainSatisfied && isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList86(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList89(runtimeScene);} //End of subevents
 elseEventsChainSatisfied = true;
 }
 }
@@ -12117,7 +12539,7 @@ gdjs.copyArray(gdjs.NightCode.GDTourchObjects2_1final, gdjs.NightCode.GDTourchOb
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16859780);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25581836);
 }
 }
 }
@@ -12267,7 +12689,7 @@ gdjs.copyArray(gdjs.NightCode.GDR_9595Hand3Objects2_1final, gdjs.NightCode.GDR_9
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16860124);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25586644);
 }
 }
 }
@@ -12417,7 +12839,7 @@ gdjs.copyArray(gdjs.NightCode.GDR_9595Hand3Objects2_1final, gdjs.NightCode.GDR_9
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12476212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25589492);
 }
 }
 }
@@ -12567,7 +12989,7 @@ gdjs.copyArray(gdjs.NightCode.GDR_9595Hand3Objects1_1final, gdjs.NightCode.GDR_9
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16158404);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25592996);
 }
 }
 }
@@ -12581,7 +13003,7 @@ if (isConditionTrue_0) {
 
 }
 
-};gdjs.NightCode.userFunc0x1125100 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1bfd658 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const BONNIE = "Bonnie";
@@ -12744,7 +13166,7 @@ function camValue(loc) {
 
 pick(CAM_VARIABLE).get(CAM_VARIABLE).setNumber(camValue(S.selected));
 };
-gdjs.NightCode.eventsList88 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.eventsList91 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -12774,7 +13196,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects4.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16215372);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25607092);
 }
 }
 }
@@ -12802,7 +13224,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects4.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16211772);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25595612);
 }
 }
 if (isConditionTrue_0) {
@@ -12847,7 +13269,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects4.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(15452204);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25597196);
 }
 }
 }
@@ -12875,7 +13297,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects3.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(15453060);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25602220);
 }
 }
 if (isConditionTrue_0) {
@@ -12892,15 +13314,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("fredBear"), gdjs.NightCode.GDfredBea
 }
 
 
-};gdjs.NightCode.asyncCallback16214268 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25605972 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList88(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList91(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(16214268, gdjs.NightCode.asyncCallback16214268);
-gdjs.NightCode.eventsList89 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25605972, gdjs.NightCode.asyncCallback25605972);
+gdjs.NightCode.eventsList92 = function(runtimeScene) {
 
 {
 
@@ -12911,19 +13333,19 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBonnieObjects2) asyncObjectsList.addObject("Bonnie", obj);
 for (const obj of gdjs.NightCode.GDfredBearObjects2) asyncObjectsList.addObject("fredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback16214268(runtimeScene, asyncObjectsList)), 16214268, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25605972(runtimeScene, asyncObjectsList)), 25605972, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList90 = function(runtimeScene) {
+};gdjs.NightCode.eventsList93 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0x1125100(runtimeScene);
+gdjs.NightCode.userFunc0x1bfd658(runtimeScene);
 
 }
 
@@ -12944,7 +13366,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16162620);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25595796);
 }
 }
 if (isConditionTrue_0) {
@@ -13005,7 +13427,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12474508);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25597828);
 }
 }
 }
@@ -13040,7 +13462,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16159212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25600548);
 }
 }
 if (isConditionTrue_0) {
@@ -13101,7 +13523,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16211476);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25602484);
 }
 }
 }
@@ -13176,19 +13598,19 @@ gdjs.copyArray(gdjs.NightCode.GDfredBearObjects2_1final, gdjs.NightCode.GDfredBe
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(16214068);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25605772);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList89(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList92(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0x199dbb8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1b172e0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const BONNIE = "Bonnie";
@@ -13351,7 +13773,7 @@ function camValue(loc) {
 
 pick(CAM_VARIABLE).get(CAM_VARIABLE).setNumber(camValue(S.selected));
 };
-gdjs.NightCode.eventsList91 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.eventsList94 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -13381,7 +13803,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects5.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11719276);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25626764);
 }
 }
 }
@@ -13409,7 +13831,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects5.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11715636);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25627612);
 }
 }
 if (isConditionTrue_0) {
@@ -13454,7 +13876,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects5.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28957652);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25628908);
 }
 }
 }
@@ -13482,7 +13904,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects4.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28958524);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25629772);
 }
 }
 if (isConditionTrue_0) {
@@ -13499,15 +13921,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("fredBear"), gdjs.NightCode.GDfredBea
 }
 
 
-};gdjs.NightCode.asyncCallback11718172 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25626028 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList91(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList94(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(11718172, gdjs.NightCode.asyncCallback11718172);
-gdjs.NightCode.eventsList92 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25626028, gdjs.NightCode.asyncCallback25626028);
+gdjs.NightCode.eventsList95 = function(runtimeScene) {
 
 {
 
@@ -13518,14 +13940,14 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBonnieObjects3) asyncObjectsList.addObject("Bonnie", obj);
 for (const obj of gdjs.NightCode.GDfredBearObjects3) asyncObjectsList.addObject("fredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback11718172(runtimeScene, asyncObjectsList)), 11718172, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25626028(runtimeScene, asyncObjectsList)), 25626028, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList93 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList96 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -13544,7 +13966,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppetObjects5.length;i<l;++i) {
 gdjs.NightCode.GDPuppetObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28962220);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25598980);
 }
 }
 if (isConditionTrue_0) {
@@ -13562,15 +13984,15 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback28961876 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25603244 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList93(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList96(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(28961876, gdjs.NightCode.asyncCallback28961876);
-gdjs.NightCode.eventsList94 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25603244, gdjs.NightCode.asyncCallback25603244);
+gdjs.NightCode.eventsList97 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -13581,14 +14003,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects4) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback28961876(runtimeScene, asyncObjectsList)), 28961876, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25603244(runtimeScene, asyncObjectsList)), 25603244, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback28960172 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25631124 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects4);
 {for(var i = 0, len = gdjs.NightCode.GDPuppetObjects4.length ;i < len;++i) {
@@ -13605,11 +14027,11 @@ gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList94(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList97(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(28960172, gdjs.NightCode.asyncCallback28960172);
-gdjs.NightCode.eventsList95 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25631124, gdjs.NightCode.asyncCallback25631124);
+gdjs.NightCode.eventsList98 = function(runtimeScene) {
 
 {
 
@@ -13618,14 +14040,14 @@ gdjs.NightCode.eventsList95 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(60, 110)), (runtimeScene) => (gdjs.NightCode.asyncCallback28960172(runtimeScene, asyncObjectsList)), 28960172, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(60, 110)), (runtimeScene) => (gdjs.NightCode.asyncCallback25631124(runtimeScene, asyncObjectsList)), 25631124, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback12284772 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25645540 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects3);
 
@@ -13635,8 +14057,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(12284772, gdjs.NightCode.asyncCallback12284772);
-gdjs.NightCode.eventsList96 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25645540, gdjs.NightCode.asyncCallback25645540);
+gdjs.NightCode.eventsList99 = function(runtimeScene) {
 
 {
 
@@ -13646,19 +14068,19 @@ gdjs.NightCode.eventsList96 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects2) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback12284772(runtimeScene, asyncObjectsList)), 12284772, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25645540(runtimeScene, asyncObjectsList)), 25645540, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList97 = function(runtimeScene) {
+};gdjs.NightCode.eventsList100 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0x199dbb8(runtimeScene);
+gdjs.NightCode.userFunc0x1b172e0(runtimeScene);
 
 }
 
@@ -13679,7 +14101,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(15455764);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25598468);
 }
 }
 if (isConditionTrue_0) {
@@ -13740,7 +14162,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(15455684);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25620236);
 }
 }
 }
@@ -13775,7 +14197,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(15453508);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25621940);
 }
 }
 if (isConditionTrue_0) {
@@ -13836,7 +14258,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11715268);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25623132);
 }
 }
 }
@@ -13911,13 +14333,13 @@ gdjs.copyArray(gdjs.NightCode.GDfredBearObjects3_1final, gdjs.NightCode.GDfredBe
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11717972);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25625828);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList92(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList95(runtimeScene);} //End of subevents
 }
 
 }
@@ -13939,13 +14361,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppet_9595JSObjects3.length;i<l;++i
 gdjs.NightCode.GDPuppet_9595JSObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28959820);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25630964);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList95(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList98(runtimeScene);} //End of subevents
 }
 
 }
@@ -14019,7 +14441,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDflash_9595lightObjects2.length;i<l;+
 gdjs.NightCode.GDflash_9595lightObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12282716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25644540);
 }
 }
 }
@@ -14039,13 +14461,13 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList96(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList99(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0x11ba390 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xb625f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const BONNIE = "Bonnie";
@@ -14208,7 +14630,7 @@ function camValue(loc) {
 
 pick(CAM_VARIABLE).get(CAM_VARIABLE).setNumber(camValue(S.selected));
 };
-gdjs.NightCode.eventsList98 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.eventsList101 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14238,7 +14660,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects5.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19423412);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25658532);
 }
 }
 }
@@ -14266,7 +14688,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects5.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19423260);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25647052);
 }
 }
 if (isConditionTrue_0) {
@@ -14311,7 +14733,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects5.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28466820);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25648636);
 }
 }
 }
@@ -14339,7 +14761,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects4.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28467636);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25653644);
 }
 }
 if (isConditionTrue_0) {
@@ -14356,15 +14778,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("fredBear"), gdjs.NightCode.GDfredBea
 }
 
 
-};gdjs.NightCode.asyncCallback19422308 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25657412 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList98(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList101(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19422308, gdjs.NightCode.asyncCallback19422308);
-gdjs.NightCode.eventsList99 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25657412, gdjs.NightCode.asyncCallback25657412);
+gdjs.NightCode.eventsList102 = function(runtimeScene) {
 
 {
 
@@ -14375,14 +14797,14 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBonnieObjects3) asyncObjectsList.addObject("Bonnie", obj);
 for (const obj of gdjs.NightCode.GDfredBearObjects3) asyncObjectsList.addObject("fredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 10)), (runtimeScene) => (gdjs.NightCode.asyncCallback19422308(runtimeScene, asyncObjectsList)), 19422308, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 10)), (runtimeScene) => (gdjs.NightCode.asyncCallback25657412(runtimeScene, asyncObjectsList)), 25657412, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback28470468 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25649500 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObjects5);
 
@@ -14394,8 +14816,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(28470468, gdjs.NightCode.asyncCallback28470468);
-gdjs.NightCode.eventsList100 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25649500, gdjs.NightCode.asyncCallback25649500);
+gdjs.NightCode.eventsList103 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14406,14 +14828,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFreddyObjects4) asyncObjectsList.addObject("Freddy", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(3, 9)), (runtimeScene) => (gdjs.NightCode.asyncCallback28470468(runtimeScene, asyncObjectsList)), 28470468, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(3, 9)), (runtimeScene) => (gdjs.NightCode.asyncCallback25649500(runtimeScene, asyncObjectsList)), 25649500, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback28469356 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25655172 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObjects4);
 
@@ -14425,11 +14847,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObj
 }
 
 { //Subevents
-gdjs.NightCode.eventsList100(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList103(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(28469356, gdjs.NightCode.asyncCallback28469356);
-gdjs.NightCode.eventsList101 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25655172, gdjs.NightCode.asyncCallback25655172);
+gdjs.NightCode.eventsList104 = function(runtimeScene) {
 
 {
 
@@ -14439,14 +14861,14 @@ gdjs.NightCode.eventsList101 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFreddyObjects3) asyncObjectsList.addObject("Freddy", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(300, 600)), (runtimeScene) => (gdjs.NightCode.asyncCallback28469356(runtimeScene, asyncObjectsList)), 28469356, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(300, 600)), (runtimeScene) => (gdjs.NightCode.asyncCallback25655172(runtimeScene, asyncObjectsList)), 25655172, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList102 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList105 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14465,7 +14887,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppetObjects5.length;i<l;++i) {
 gdjs.NightCode.GDPuppetObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28469892);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25672796);
 }
 }
 if (isConditionTrue_0) {
@@ -14483,15 +14905,15 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback28468532 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25671940 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList102(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList105(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(28468532, gdjs.NightCode.asyncCallback28468532);
-gdjs.NightCode.eventsList103 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25671940, gdjs.NightCode.asyncCallback25671940);
+gdjs.NightCode.eventsList106 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14502,14 +14924,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects4) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback28468532(runtimeScene, asyncObjectsList)), 28468532, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25671940(runtimeScene, asyncObjectsList)), 25671940, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback28469604 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25671196 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects4);
 {for(var i = 0, len = gdjs.NightCode.GDPuppetObjects4.length ;i < len;++i) {
@@ -14526,11 +14948,11 @@ gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList103(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList106(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(28469604, gdjs.NightCode.asyncCallback28469604);
-gdjs.NightCode.eventsList104 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25671196, gdjs.NightCode.asyncCallback25671196);
+gdjs.NightCode.eventsList107 = function(runtimeScene) {
 
 {
 
@@ -14539,14 +14961,14 @@ gdjs.NightCode.eventsList104 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(40, 100)), (runtimeScene) => (gdjs.NightCode.asyncCallback28469604(runtimeScene, asyncObjectsList)), 28469604, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(40, 100)), (runtimeScene) => (gdjs.NightCode.asyncCallback25671196(runtimeScene, asyncObjectsList)), 25671196, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback32970348 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25675252 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects4);
 
@@ -14556,8 +14978,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(32970348, gdjs.NightCode.asyncCallback32970348);
-gdjs.NightCode.eventsList105 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25675252, gdjs.NightCode.asyncCallback25675252);
+gdjs.NightCode.eventsList108 = function(runtimeScene) {
 
 {
 
@@ -14567,14 +14989,14 @@ gdjs.NightCode.eventsList105 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects3) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback32970348(runtimeScene, asyncObjectsList)), 32970348, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.NightCode.asyncCallback25675252(runtimeScene, asyncObjectsList)), 25675252, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList106 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList109 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14604,7 +15026,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects7.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects7.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(32971004);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25677956);
 }
 }
 }
@@ -14646,7 +15068,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects6.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects6.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19276820);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25678924);
 }
 }
 }
@@ -14669,15 +15091,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objec
 }
 
 
-};gdjs.NightCode.asyncCallback32968588 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25677132 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList106(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList109(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(32968588, gdjs.NightCode.asyncCallback32968588);
-gdjs.NightCode.eventsList107 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25677132, gdjs.NightCode.asyncCallback25677132);
+gdjs.NightCode.eventsList110 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14689,14 +15111,14 @@ const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 /* Don't save Endo as it will be provided by the parent asyncObjectsList. */
 for (const obj of gdjs.NightCode.GDEndo2Objects5) asyncObjectsList.addObject("Endo2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback32968588(runtimeScene, asyncObjectsList)), 32968588, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25677132(runtimeScene, asyncObjectsList)), 25677132, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback32970908 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25676636 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objects5);
 {for(var i = 0, len = gdjs.NightCode.GDEndo2Objects5.length ;i < len;++i) {
@@ -14707,11 +15129,11 @@ gdjs.copyArray(runtimeScene.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objects5)
 }
 
 { //Subevents
-gdjs.NightCode.eventsList107(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList110(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(32970908, gdjs.NightCode.asyncCallback32970908);
-gdjs.NightCode.eventsList108 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25676636, gdjs.NightCode.asyncCallback25676636);
+gdjs.NightCode.eventsList111 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14722,14 +15144,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEndoObjects4) asyncObjectsList.addObject("Endo", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback32970908(runtimeScene, asyncObjectsList)), 32970908, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback25676636(runtimeScene, asyncObjectsList)), 25676636, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback32971444 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25676332 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Endo"), gdjs.NightCode.GDEndoObjects4);
 
@@ -14739,11 +15161,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Endo"), gdjs.NightCode.GDEndoObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList108(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList111(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(32971444, gdjs.NightCode.asyncCallback32971444);
-gdjs.NightCode.eventsList109 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25676332, gdjs.NightCode.asyncCallback25676332);
+gdjs.NightCode.eventsList112 = function(runtimeScene) {
 
 {
 
@@ -14753,14 +15175,14 @@ gdjs.NightCode.eventsList109 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEndoObjects3) asyncObjectsList.addObject("Endo", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(270, 450)), (runtimeScene) => (gdjs.NightCode.asyncCallback32971444(runtimeScene, asyncObjectsList)), 32971444, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(270, 450)), (runtimeScene) => (gdjs.NightCode.asyncCallback25676332(runtimeScene, asyncObjectsList)), 25676332, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList110 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList113 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14820,15 +15242,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear2"), gdjs.NightCode.GDGo
 }
 
 
-};gdjs.NightCode.asyncCallback19281084 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25681060 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList110(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList113(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19281084, gdjs.NightCode.asyncCallback19281084);
-gdjs.NightCode.eventsList111 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25681060, gdjs.NightCode.asyncCallback25681060);
+gdjs.NightCode.eventsList114 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14840,14 +15262,14 @@ const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects4) asyncObjectsList.addObject("GoldFredBear", obj);
 for (const obj of gdjs.NightCode.GDGoldFredBear2Objects4) asyncObjectsList.addObject("GoldFredBear2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback19281084(runtimeScene, asyncObjectsList)), 19281084, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25681060(runtimeScene, asyncObjectsList)), 25681060, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback19279852 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25680492 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGoldFredBearObjects4);
 
@@ -14864,11 +15286,11 @@ gdjs.copyArray(runtimeScene.getObjects("GoldFredBear2"), gdjs.NightCode.GDGoldFr
 }
 
 { //Subevents
-gdjs.NightCode.eventsList111(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList114(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19279852, gdjs.NightCode.asyncCallback19279852);
-gdjs.NightCode.eventsList112 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25680492, gdjs.NightCode.asyncCallback25680492);
+gdjs.NightCode.eventsList115 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -14879,14 +15301,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects3) asyncObjectsList.addObject("GoldFredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback19279852(runtimeScene, asyncObjectsList)), 19279852, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback25680492(runtimeScene, asyncObjectsList)), 25680492, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback19279220 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25680172 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGoldFredBearObjects3);
 
@@ -14896,11 +15318,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGol
 }
 
 { //Subevents
-gdjs.NightCode.eventsList112(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList115(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(19279220, gdjs.NightCode.asyncCallback19279220);
-gdjs.NightCode.eventsList113 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25680172, gdjs.NightCode.asyncCallback25680172);
+gdjs.NightCode.eventsList116 = function(runtimeScene) {
 
 {
 
@@ -14910,19 +15332,19 @@ gdjs.NightCode.eventsList113 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects2) asyncObjectsList.addObject("GoldFredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(200, 400)), (runtimeScene) => (gdjs.NightCode.asyncCallback19279220(runtimeScene, asyncObjectsList)), 19279220, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(200, 400)), (runtimeScene) => (gdjs.NightCode.asyncCallback25680172(runtimeScene, asyncObjectsList)), 25680172, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList114 = function(runtimeScene) {
+};gdjs.NightCode.eventsList117 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0x11ba390(runtimeScene);
+gdjs.NightCode.userFunc0xb625f0(runtimeScene);
 
 }
 
@@ -14943,7 +15365,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12286700);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25647236);
 }
 }
 if (isConditionTrue_0) {
@@ -15004,7 +15426,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12284324);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25649268);
 }
 }
 }
@@ -15039,7 +15461,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12283284);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25651988);
 }
 }
 if (isConditionTrue_0) {
@@ -15100,7 +15522,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19419524);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25653924);
 }
 }
 }
@@ -15175,13 +15597,13 @@ gdjs.copyArray(gdjs.NightCode.GDfredBearObjects3_1final, gdjs.NightCode.GDfredBe
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19422108);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25657212);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList99(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList102(runtimeScene);} //End of subevents
 }
 
 }
@@ -15203,13 +15625,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDFreddyObjects3.length;i<l;++i) {
 gdjs.NightCode.GDFreddyObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28469004);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25655060);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList101(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList104(runtimeScene);} //End of subevents
 }
 
 }
@@ -15231,13 +15653,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppet_9595JSObjects3.length;i<l;++i
 gdjs.NightCode.GDPuppet_9595JSObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28471428);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25654236);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList104(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList107(runtimeScene);} //End of subevents
 }
 
 }
@@ -15301,7 +15723,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDflash_9595lightObjects3.length;i<l;+
 gdjs.NightCode.GDflash_9595lightObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(32968068);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25674508);
 }
 }
 }
@@ -15320,7 +15742,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList105(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList108(runtimeScene);} //End of subevents
 }
 
 }
@@ -15342,13 +15764,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects3.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(32971092);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25676140);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList109(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList112(runtimeScene);} //End of subevents
 }
 
 }
@@ -15370,19 +15792,19 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDGoldFredBearObjects2.length;i<l;++i)
 gdjs.NightCode.GDGoldFredBearObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(19278868);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25679980);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList113(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList116(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0xeacc08 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xafa190 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const BONNIE = "Bonnie";
@@ -15545,7 +15967,7 @@ function camValue(loc) {
 
 pick(CAM_VARIABLE).get(CAM_VARIABLE).setNumber(camValue(S.selected));
 };
-gdjs.NightCode.eventsList115 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.eventsList118 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -15575,7 +15997,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects5.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14072156);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25695876);
 }
 }
 }
@@ -15603,7 +16025,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects5.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14073212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25690260);
 }
 }
 if (isConditionTrue_0) {
@@ -15648,7 +16070,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects5.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14074516);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25685948);
 }
 }
 }
@@ -15676,7 +16098,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects4.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14075388);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25690892);
 }
 }
 if (isConditionTrue_0) {
@@ -15693,15 +16115,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("fredBear"), gdjs.NightCode.GDfredBea
 }
 
 
-};gdjs.NightCode.asyncCallback14070964 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25694756 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList115(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList118(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14070964, gdjs.NightCode.asyncCallback14070964);
-gdjs.NightCode.eventsList116 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25694756, gdjs.NightCode.asyncCallback25694756);
+gdjs.NightCode.eventsList119 = function(runtimeScene) {
 
 {
 
@@ -15712,14 +16134,14 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBonnieObjects3) asyncObjectsList.addObject("Bonnie", obj);
 for (const obj of gdjs.NightCode.GDfredBearObjects3) asyncObjectsList.addObject("fredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 10)), (runtimeScene) => (gdjs.NightCode.asyncCallback14070964(runtimeScene, asyncObjectsList)), 14070964, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 10)), (runtimeScene) => (gdjs.NightCode.asyncCallback25694756(runtimeScene, asyncObjectsList)), 25694756, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback33541124 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25691508 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObjects5);
 
@@ -15731,8 +16153,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(33541124, gdjs.NightCode.asyncCallback33541124);
-gdjs.NightCode.eventsList117 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25691508, gdjs.NightCode.asyncCallback25691508);
+gdjs.NightCode.eventsList120 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -15743,14 +16165,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFreddyObjects4) asyncObjectsList.addObject("Freddy", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(3, 9)), (runtimeScene) => (gdjs.NightCode.asyncCallback33541124(runtimeScene, asyncObjectsList)), 33541124, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(3, 9)), (runtimeScene) => (gdjs.NightCode.asyncCallback25691508(runtimeScene, asyncObjectsList)), 25691508, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback14073604 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25692404 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObjects4);
 
@@ -15762,11 +16184,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObj
 }
 
 { //Subevents
-gdjs.NightCode.eventsList117(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList120(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(14073604, gdjs.NightCode.asyncCallback14073604);
-gdjs.NightCode.eventsList118 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25692404, gdjs.NightCode.asyncCallback25692404);
+gdjs.NightCode.eventsList121 = function(runtimeScene) {
 
 {
 
@@ -15776,14 +16198,14 @@ gdjs.NightCode.eventsList118 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFreddyObjects3) asyncObjectsList.addObject("Freddy", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(300, 600)), (runtimeScene) => (gdjs.NightCode.asyncCallback14073604(runtimeScene, asyncObjectsList)), 14073604, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(300, 600)), (runtimeScene) => (gdjs.NightCode.asyncCallback25692404(runtimeScene, asyncObjectsList)), 25692404, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList119 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList122 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -15802,7 +16224,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppetObjects5.length;i<l;++i) {
 gdjs.NightCode.GDPuppetObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33544580);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25710084);
 }
 }
 if (isConditionTrue_0) {
@@ -15820,15 +16242,15 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback33542508 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25709532 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList119(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList122(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(33542508, gdjs.NightCode.asyncCallback33542508);
-gdjs.NightCode.eventsList120 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25709532, gdjs.NightCode.asyncCallback25709532);
+gdjs.NightCode.eventsList123 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -15839,14 +16261,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects4) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback33542508(runtimeScene, asyncObjectsList)), 33542508, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25709532(runtimeScene, asyncObjectsList)), 25709532, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback33542260 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25708436 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects4);
 {for(var i = 0, len = gdjs.NightCode.GDPuppetObjects4.length ;i < len;++i) {
@@ -15863,11 +16285,11 @@ gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList120(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList123(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(33542260, gdjs.NightCode.asyncCallback33542260);
-gdjs.NightCode.eventsList121 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25708436, gdjs.NightCode.asyncCallback25708436);
+gdjs.NightCode.eventsList124 = function(runtimeScene) {
 
 {
 
@@ -15876,14 +16298,14 @@ gdjs.NightCode.eventsList121 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(30, 80)), (runtimeScene) => (gdjs.NightCode.asyncCallback33542260(runtimeScene, asyncObjectsList)), 33542260, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(30, 80)), (runtimeScene) => (gdjs.NightCode.asyncCallback25708436(runtimeScene, asyncObjectsList)), 25708436, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback21017020 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25712484 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects4);
 
@@ -15893,8 +16315,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(21017020, gdjs.NightCode.asyncCallback21017020);
-gdjs.NightCode.eventsList122 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25712484, gdjs.NightCode.asyncCallback25712484);
+gdjs.NightCode.eventsList125 = function(runtimeScene) {
 
 {
 
@@ -15904,14 +16326,14 @@ gdjs.NightCode.eventsList122 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects3) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback21017020(runtimeScene, asyncObjectsList)), 21017020, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25712484(runtimeScene, asyncObjectsList)), 25712484, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList123 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList126 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -15941,7 +16363,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects7.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects7.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(21020604);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25715252);
 }
 }
 }
@@ -15983,7 +16405,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects6.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects6.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(21018996);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25716212);
 }
 }
 }
@@ -16006,15 +16428,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objec
 }
 
 
-};gdjs.NightCode.asyncCallback21019908 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25714292 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList123(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList126(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(21019908, gdjs.NightCode.asyncCallback21019908);
-gdjs.NightCode.eventsList124 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25714292, gdjs.NightCode.asyncCallback25714292);
+gdjs.NightCode.eventsList127 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -16026,14 +16448,14 @@ const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 /* Don't save Endo as it will be provided by the parent asyncObjectsList. */
 for (const obj of gdjs.NightCode.GDEndo2Objects5) asyncObjectsList.addObject("Endo2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback21019908(runtimeScene, asyncObjectsList)), 21019908, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25714292(runtimeScene, asyncObjectsList)), 25714292, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback21018900 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25713844 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objects5);
 {for(var i = 0, len = gdjs.NightCode.GDEndo2Objects5.length ;i < len;++i) {
@@ -16044,11 +16466,11 @@ gdjs.copyArray(runtimeScene.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objects5)
 }
 
 { //Subevents
-gdjs.NightCode.eventsList124(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList127(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(21018900, gdjs.NightCode.asyncCallback21018900);
-gdjs.NightCode.eventsList125 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25713844, gdjs.NightCode.asyncCallback25713844);
+gdjs.NightCode.eventsList128 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -16059,14 +16481,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEndoObjects4) asyncObjectsList.addObject("Endo", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback21018900(runtimeScene, asyncObjectsList)), 21018900, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback25713844(runtimeScene, asyncObjectsList)), 25713844, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback21018388 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25713564 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Endo"), gdjs.NightCode.GDEndoObjects4);
 
@@ -16076,11 +16498,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Endo"), gdjs.NightCode.GDEndoObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList125(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList128(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(21018388, gdjs.NightCode.asyncCallback21018388);
-gdjs.NightCode.eventsList126 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25713564, gdjs.NightCode.asyncCallback25713564);
+gdjs.NightCode.eventsList129 = function(runtimeScene) {
 
 {
 
@@ -16090,14 +16512,14 @@ gdjs.NightCode.eventsList126 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEndoObjects3) asyncObjectsList.addObject("Endo", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(250, 400)), (runtimeScene) => (gdjs.NightCode.asyncCallback21018388(runtimeScene, asyncObjectsList)), 21018388, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(250, 400)), (runtimeScene) => (gdjs.NightCode.asyncCallback25713564(runtimeScene, asyncObjectsList)), 25713564, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList127 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList130 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -16157,15 +16579,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear2"), gdjs.NightCode.GDGo
 }
 
 
-};gdjs.NightCode.asyncCallback26226324 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25718332 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList127(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList130(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(26226324, gdjs.NightCode.asyncCallback26226324);
-gdjs.NightCode.eventsList128 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25718332, gdjs.NightCode.asyncCallback25718332);
+gdjs.NightCode.eventsList131 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -16177,14 +16599,14 @@ const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects4) asyncObjectsList.addObject("GoldFredBear", obj);
 for (const obj of gdjs.NightCode.GDGoldFredBear2Objects4) asyncObjectsList.addObject("GoldFredBear2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback26226324(runtimeScene, asyncObjectsList)), 26226324, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25718332(runtimeScene, asyncObjectsList)), 25718332, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback21016636 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25717764 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGoldFredBearObjects4);
 
@@ -16201,11 +16623,11 @@ gdjs.copyArray(runtimeScene.getObjects("GoldFredBear2"), gdjs.NightCode.GDGoldFr
 }
 
 { //Subevents
-gdjs.NightCode.eventsList128(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList131(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(21016636, gdjs.NightCode.asyncCallback21016636);
-gdjs.NightCode.eventsList129 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25717764, gdjs.NightCode.asyncCallback25717764);
+gdjs.NightCode.eventsList132 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -16216,14 +16638,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects3) asyncObjectsList.addObject("GoldFredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback21016636(runtimeScene, asyncObjectsList)), 21016636, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback25717764(runtimeScene, asyncObjectsList)), 25717764, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback21019268 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25717444 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGoldFredBearObjects3);
 
@@ -16233,11 +16655,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGol
 }
 
 { //Subevents
-gdjs.NightCode.eventsList129(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList132(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(21019268, gdjs.NightCode.asyncCallback21019268);
-gdjs.NightCode.eventsList130 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25717444, gdjs.NightCode.asyncCallback25717444);
+gdjs.NightCode.eventsList133 = function(runtimeScene) {
 
 {
 
@@ -16247,19 +16669,19 @@ gdjs.NightCode.eventsList130 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects2) asyncObjectsList.addObject("GoldFredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(100, 200)), (runtimeScene) => (gdjs.NightCode.asyncCallback21019268(runtimeScene, asyncObjectsList)), 21019268, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(100, 200)), (runtimeScene) => (gdjs.NightCode.asyncCallback25717444(runtimeScene, asyncObjectsList)), 25717444, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList131 = function(runtimeScene) {
+};gdjs.NightCode.eventsList134 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0xeacc08(runtimeScene);
+gdjs.NightCode.userFunc0xafa190(runtimeScene);
 
 }
 
@@ -16280,7 +16702,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25621668);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25684588);
 }
 }
 if (isConditionTrue_0) {
@@ -16341,7 +16763,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects3.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25623548);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25686620);
 }
 }
 }
@@ -16376,7 +16798,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25626268);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25689236);
 }
 }
 if (isConditionTrue_0) {
@@ -16437,7 +16859,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects3.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25623268);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25691172);
 }
 }
 }
@@ -16512,13 +16934,13 @@ gdjs.copyArray(gdjs.NightCode.GDfredBearObjects3_1final, gdjs.NightCode.GDfredBe
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14070788);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25694556);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList116(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList119(runtimeScene);} //End of subevents
 }
 
 }
@@ -16540,13 +16962,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDFreddyObjects3.length;i<l;++i) {
 gdjs.NightCode.GDFreddyObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25624644);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25692268);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList118(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList121(runtimeScene);} //End of subevents
 }
 
 }
@@ -16568,13 +16990,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppet_9595JSObjects3.length;i<l;++i
 gdjs.NightCode.GDPuppet_9595JSObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33542100);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25687316);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList121(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList124(runtimeScene);} //End of subevents
 }
 
 }
@@ -16638,7 +17060,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDflash_9595lightObjects3.length;i<l;+
 gdjs.NightCode.GDflash_9595lightObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(33541052);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25711740);
 }
 }
 }
@@ -16657,7 +17079,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList122(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList125(runtimeScene);} //End of subevents
 }
 
 }
@@ -16679,13 +17101,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects3.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(21018036);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25713388);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList126(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList129(runtimeScene);} //End of subevents
 }
 
 }
@@ -16707,19 +17129,19 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDGoldFredBearObjects2.length;i<l;++i)
 gdjs.NightCode.GDGoldFredBearObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(21017716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25717252);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList130(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList133(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.userFunc0x1c33460 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x11723b8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const BONNIE = "Bonnie";
@@ -16882,7 +17304,7 @@ function camValue(loc) {
 
 pick(CAM_VARIABLE).get(CAM_VARIABLE).setNumber(camValue(S.selected));
 };
-gdjs.NightCode.eventsList132 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.eventsList135 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -16912,7 +17334,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects4.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(26225716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25733044);
 }
 }
 }
@@ -16940,7 +17362,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoor2Objects4.length;i<l;++i) {
 gdjs.NightCode.GDdoor2Objects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27890116);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25721564);
 }
 }
 if (isConditionTrue_0) {
@@ -16985,7 +17407,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects4.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(10361084);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25723108);
 }
 }
 }
@@ -17013,7 +17435,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDdoorObjects3.length;i<l;++i) {
 gdjs.NightCode.GDdoorObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(10361956);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25728228);
 }
 }
 if (isConditionTrue_0) {
@@ -17030,15 +17452,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("fredBear"), gdjs.NightCode.GDfredBea
 }
 
 
-};gdjs.NightCode.asyncCallback27888932 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25731924 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList132(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList135(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(27888932, gdjs.NightCode.asyncCallback27888932);
-gdjs.NightCode.eventsList133 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25731924, gdjs.NightCode.asyncCallback25731924);
+gdjs.NightCode.eventsList136 = function(runtimeScene) {
 
 {
 
@@ -17049,14 +17471,14 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDBonnieObjects2) asyncObjectsList.addObject("Bonnie", obj);
 for (const obj of gdjs.NightCode.GDfredBearObjects2) asyncObjectsList.addObject("fredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 10)), (runtimeScene) => (gdjs.NightCode.asyncCallback27888932(runtimeScene, asyncObjectsList)), 27888932, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 10)), (runtimeScene) => (gdjs.NightCode.asyncCallback25731924(runtimeScene, asyncObjectsList)), 25731924, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback10364788 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25729820 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObjects4);
 
@@ -17068,8 +17490,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10364788, gdjs.NightCode.asyncCallback10364788);
-gdjs.NightCode.eventsList134 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25729820, gdjs.NightCode.asyncCallback25729820);
+gdjs.NightCode.eventsList137 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17080,14 +17502,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFreddyObjects3) asyncObjectsList.addObject("Freddy", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(3, 9)), (runtimeScene) => (gdjs.NightCode.asyncCallback10364788(runtimeScene, asyncObjectsList)), 10364788, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(3, 9)), (runtimeScene) => (gdjs.NightCode.asyncCallback25729820(runtimeScene, asyncObjectsList)), 25729820, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback10363676 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25729572 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObjects3);
 
@@ -17099,11 +17521,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Freddy"), gdjs.NightCode.GDFreddyObj
 }
 
 { //Subevents
-gdjs.NightCode.eventsList134(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList137(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10363676, gdjs.NightCode.asyncCallback10363676);
-gdjs.NightCode.eventsList135 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25729572, gdjs.NightCode.asyncCallback25729572);
+gdjs.NightCode.eventsList138 = function(runtimeScene) {
 
 {
 
@@ -17113,14 +17535,14 @@ gdjs.NightCode.eventsList135 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDFreddyObjects2) asyncObjectsList.addObject("Freddy", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(300, 600)), (runtimeScene) => (gdjs.NightCode.asyncCallback10363676(runtimeScene, asyncObjectsList)), 10363676, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(300, 600)), (runtimeScene) => (gdjs.NightCode.asyncCallback25729572(runtimeScene, asyncObjectsList)), 25729572, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList136 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList139 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17139,7 +17561,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppetObjects4.length;i<l;++i) {
 gdjs.NightCode.GDPuppetObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31679388);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25747236);
 }
 }
 if (isConditionTrue_0) {
@@ -17157,15 +17579,15 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.asyncCallback31678836 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25728996 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList136(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList139(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(31678836, gdjs.NightCode.asyncCallback31678836);
-gdjs.NightCode.eventsList137 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25728996, gdjs.NightCode.asyncCallback25728996);
+gdjs.NightCode.eventsList140 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17176,14 +17598,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects3) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback31678836(runtimeScene, asyncObjectsList)), 31678836, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(6, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25728996(runtimeScene, asyncObjectsList)), 25728996, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback10365276 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25745708 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects3);
 {for(var i = 0, len = gdjs.NightCode.GDPuppetObjects3.length ;i < len;++i) {
@@ -17200,11 +17622,11 @@ gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList137(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList140(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10365276, gdjs.NightCode.asyncCallback10365276);
-gdjs.NightCode.eventsList138 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25745708, gdjs.NightCode.asyncCallback25745708);
+gdjs.NightCode.eventsList141 = function(runtimeScene) {
 
 {
 
@@ -17213,14 +17635,14 @@ gdjs.NightCode.eventsList138 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(25, 60)), (runtimeScene) => (gdjs.NightCode.asyncCallback10365276(runtimeScene, asyncObjectsList)), 10365276, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(25, 60)), (runtimeScene) => (gdjs.NightCode.asyncCallback25745708(runtimeScene, asyncObjectsList)), 25745708, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback10362340 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25749804 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects3);
 
@@ -17230,8 +17652,8 @@ gdjs.copyArray(asyncObjectsList.getObjects("Puppet"), gdjs.NightCode.GDPuppetObj
 }
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(10362340, gdjs.NightCode.asyncCallback10362340);
-gdjs.NightCode.eventsList139 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25749804, gdjs.NightCode.asyncCallback25749804);
+gdjs.NightCode.eventsList142 = function(runtimeScene) {
 
 {
 
@@ -17241,14 +17663,14 @@ gdjs.NightCode.eventsList139 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDPuppetObjects2) asyncObjectsList.addObject("Puppet", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback10362340(runtimeScene, asyncObjectsList)), 10362340, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.NightCode.asyncCallback25749804(runtimeScene, asyncObjectsList)), 25749804, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList140 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList143 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17278,7 +17700,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects6.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects6.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29745428);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25752508);
 }
 }
 }
@@ -17320,7 +17742,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects5.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects5.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29746604);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25753476);
 }
 }
 }
@@ -17343,15 +17765,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objec
 }
 
 
-};gdjs.NightCode.asyncCallback31682780 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25751684 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList140(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList143(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(31682780, gdjs.NightCode.asyncCallback31682780);
-gdjs.NightCode.eventsList141 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25751684, gdjs.NightCode.asyncCallback25751684);
+gdjs.NightCode.eventsList144 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17363,14 +17785,14 @@ const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 /* Don't save Endo as it will be provided by the parent asyncObjectsList. */
 for (const obj of gdjs.NightCode.GDEndo2Objects4) asyncObjectsList.addObject("Endo2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback31682780(runtimeScene, asyncObjectsList)), 31682780, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25751684(runtimeScene, asyncObjectsList)), 25751684, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback31681036 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25751188 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objects4);
 {for(var i = 0, len = gdjs.NightCode.GDEndo2Objects4.length ;i < len;++i) {
@@ -17381,11 +17803,11 @@ gdjs.copyArray(runtimeScene.getObjects("Endo2"), gdjs.NightCode.GDEndo2Objects4)
 }
 
 { //Subevents
-gdjs.NightCode.eventsList141(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList144(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(31681036, gdjs.NightCode.asyncCallback31681036);
-gdjs.NightCode.eventsList142 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25751188, gdjs.NightCode.asyncCallback25751188);
+gdjs.NightCode.eventsList145 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17396,14 +17818,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEndoObjects3) asyncObjectsList.addObject("Endo", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback31681036(runtimeScene, asyncObjectsList)), 31681036, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback25751188(runtimeScene, asyncObjectsList)), 25751188, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback31678068 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25750884 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Endo"), gdjs.NightCode.GDEndoObjects3);
 
@@ -17413,11 +17835,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("Endo"), gdjs.NightCode.GDEndoObjects
 }
 
 { //Subevents
-gdjs.NightCode.eventsList142(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList145(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(31678068, gdjs.NightCode.asyncCallback31678068);
-gdjs.NightCode.eventsList143 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25750884, gdjs.NightCode.asyncCallback25750884);
+gdjs.NightCode.eventsList146 = function(runtimeScene) {
 
 {
 
@@ -17427,14 +17849,14 @@ gdjs.NightCode.eventsList143 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDEndoObjects2) asyncObjectsList.addObject("Endo", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(250, 400)), (runtimeScene) => (gdjs.NightCode.asyncCallback31678068(runtimeScene, asyncObjectsList)), 31678068, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(250, 400)), (runtimeScene) => (gdjs.NightCode.asyncCallback25750884(runtimeScene, asyncObjectsList)), 25750884, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList144 = function(runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.eventsList147 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17494,15 +17916,15 @@ gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear2"), gdjs.NightCode.GDGo
 }
 
 
-};gdjs.NightCode.asyncCallback29749820 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25755612 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 
 { //Subevents
-gdjs.NightCode.eventsList144(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList147(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(29749820, gdjs.NightCode.asyncCallback29749820);
-gdjs.NightCode.eventsList145 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25755612, gdjs.NightCode.asyncCallback25755612);
+gdjs.NightCode.eventsList148 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17514,14 +17936,14 @@ const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects3) asyncObjectsList.addObject("GoldFredBear", obj);
 for (const obj of gdjs.NightCode.GDGoldFredBear2Objects3) asyncObjectsList.addObject("GoldFredBear2", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback29749820(runtimeScene, asyncObjectsList)), 29749820, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(5, 12)), (runtimeScene) => (gdjs.NightCode.asyncCallback25755612(runtimeScene, asyncObjectsList)), 25755612, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback29748788 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25755044 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGoldFredBearObjects3);
 
@@ -17538,11 +17960,11 @@ gdjs.copyArray(runtimeScene.getObjects("GoldFredBear2"), gdjs.NightCode.GDGoldFr
 }
 
 { //Subevents
-gdjs.NightCode.eventsList145(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList148(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(29748788, gdjs.NightCode.asyncCallback29748788);
-gdjs.NightCode.eventsList146 = function(runtimeScene, asyncObjectsList) {
+gdjs.NightCode.idToCallbackMap.set(25755044, gdjs.NightCode.asyncCallback25755044);
+gdjs.NightCode.eventsList149 = function(runtimeScene, asyncObjectsList) {
 
 {
 
@@ -17553,14 +17975,14 @@ const parentAsyncObjectsList = asyncObjectsList;
 const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects2) asyncObjectsList.addObject("GoldFredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback29748788(runtimeScene, asyncObjectsList)), 29748788, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(7, 18)), (runtimeScene) => (gdjs.NightCode.asyncCallback25755044(runtimeScene, asyncObjectsList)), 25755044, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.asyncCallback29748156 = function (runtimeScene, asyncObjectsList) {
+};gdjs.NightCode.asyncCallback25754724 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGoldFredBearObjects2);
 
@@ -17570,11 +17992,11 @@ gdjs.copyArray(asyncObjectsList.getObjects("GoldFredBear"), gdjs.NightCode.GDGol
 }
 
 { //Subevents
-gdjs.NightCode.eventsList146(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.NightCode.eventsList149(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.NightCode.localVariables.length = 0;
 }
-gdjs.NightCode.idToCallbackMap.set(29748156, gdjs.NightCode.asyncCallback29748156);
-gdjs.NightCode.eventsList147 = function(runtimeScene) {
+gdjs.NightCode.idToCallbackMap.set(25754724, gdjs.NightCode.asyncCallback25754724);
+gdjs.NightCode.eventsList150 = function(runtimeScene) {
 
 {
 
@@ -17584,19 +18006,19 @@ gdjs.NightCode.eventsList147 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.NightCode.localVariables);
 for (const obj of gdjs.NightCode.GDGoldFredBearObjects1) asyncObjectsList.addObject("GoldFredBear", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(70, 120)), (runtimeScene) => (gdjs.NightCode.asyncCallback29748156(runtimeScene, asyncObjectsList)), 29748156, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs.randomInRange(70, 120)), (runtimeScene) => (gdjs.NightCode.asyncCallback25754724(runtimeScene, asyncObjectsList)), 25754724, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.NightCode.eventsList148 = function(runtimeScene) {
+};gdjs.NightCode.eventsList151 = function(runtimeScene) {
 
 {
 
 
-gdjs.NightCode.userFunc0x1c33460(runtimeScene);
+gdjs.NightCode.userFunc0x11723b8(runtimeScene);
 
 }
 
@@ -17617,7 +18039,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects2.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(26230780);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25721748);
 }
 }
 if (isConditionTrue_0) {
@@ -17678,7 +18100,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects2.length;i<l;++i) {
 gdjs.NightCode.GDBonnieObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(26226628);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25723780);
 }
 }
 }
@@ -17713,7 +18135,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects2.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27887748);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25726500);
 }
 }
 if (isConditionTrue_0) {
@@ -17774,7 +18196,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects2.length;i<l;++i) {
 gdjs.NightCode.GDfredBearObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27889564);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25728436);
 }
 }
 }
@@ -17849,13 +18271,13 @@ gdjs.copyArray(gdjs.NightCode.GDfredBearObjects2_1final, gdjs.NightCode.GDfredBe
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27888572);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25731724);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList133(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList136(runtimeScene);} //End of subevents
 }
 
 }
@@ -17877,13 +18299,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDFreddyObjects2.length;i<l;++i) {
 gdjs.NightCode.GDFreddyObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(10363324);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25724932);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList135(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList138(runtimeScene);} //End of subevents
 }
 
 }
@@ -17905,13 +18327,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppet_9595JSObjects2.length;i<l;++i
 gdjs.NightCode.GDPuppet_9595JSObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(27890828);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25728708);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList138(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList141(runtimeScene);} //End of subevents
 }
 
 }
@@ -17975,7 +18397,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDflash_9595lightObjects2.length;i<l;+
 gdjs.NightCode.GDflash_9595lightObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31682228);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25749060);
 }
 }
 }
@@ -17994,7 +18416,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.NightCode.eventsList139(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList142(runtimeScene);} //End of subevents
 }
 
 }
@@ -18016,13 +18438,13 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDEndoObjects2.length;i<l;++i) {
 gdjs.NightCode.GDEndoObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31681756);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25750692);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList143(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList146(runtimeScene);} //End of subevents
 }
 
 }
@@ -18044,19 +18466,19 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDGoldFredBearObjects1.length;i<l;++i)
 gdjs.NightCode.GDGoldFredBearObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29747804);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25754532);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList147(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList150(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.eventsList149 = function(runtimeScene) {
+};gdjs.NightCode.eventsList152 = function(runtimeScene) {
 
 {
 
@@ -18080,7 +18502,7 @@ gdjs.NightCode.GDbodyObjects2.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList90(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList93(runtimeScene);} //End of subevents
 }
 
 }
@@ -18108,7 +18530,7 @@ gdjs.NightCode.GDbodyObjects2.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList97(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList100(runtimeScene);} //End of subevents
 }
 
 }
@@ -18136,7 +18558,7 @@ gdjs.NightCode.GDbodyObjects2.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList114(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList117(runtimeScene);} //End of subevents
 }
 
 }
@@ -18164,7 +18586,7 @@ gdjs.NightCode.GDbodyObjects2.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList131(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList134(runtimeScene);} //End of subevents
 }
 
 }
@@ -18192,13 +18614,13 @@ gdjs.NightCode.GDbodyObjects1.length = k;
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList148(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList151(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.eventsList150 = function(runtimeScene) {
+};gdjs.NightCode.eventsList153 = function(runtimeScene) {
 
 {
 
@@ -18213,13 +18635,13 @@ isConditionTrue_0 = gdjs.evtsExt__WebXR__isWebXRSupported.func(runtimeScene, nul
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.NightCode.eventsList149(runtimeScene);} //End of subevents
+gdjs.NightCode.eventsList152(runtimeScene);} //End of subevents
 }
 
 }
 
 
-};gdjs.NightCode.eventsList151 = function(runtimeScene) {
+};gdjs.NightCode.eventsList154 = function(runtimeScene) {
 {
 
 let elseEventsChainSatisfied = false;
@@ -18393,6 +18815,20 @@ gdjs.NightCode.eventsList26(runtimeScene);} //End of subevents
 
 
 let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtTools.sound.playSound(runtimeScene, "fnaf main.mp3", true, 15, 0.7);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
 {
 gdjs.copyArray(runtimeScene.getObjects("L_Hand"), gdjs.NightCode.GDL_9595HandObjects1);
 gdjs.copyArray(runtimeScene.getObjects("L_Hand2"), gdjs.NightCode.GDL_9595Hand2Objects1);
@@ -18407,8 +18843,6 @@ gdjs.copyArray(runtimeScene.getObjects("flash_light"), gdjs.NightCode.GDflash_95
 {for(var i = 0, len = gdjs.NightCode.GDL_9595Hand2Objects1.length ;i < len;++i) {
     gdjs.NightCode.GDL_9595Hand2Objects1[i].getBehavior("Sticker").Stick(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595HandObjects1Objects, null);
 }
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "Sound_2026_10_02_22_28.mp3", false, 3, 0.7);
 }
 {for(var i = 0, len = gdjs.NightCode.GDNightObjects1.length ;i < len;++i) {
     gdjs.NightCode.GDNightObjects1[i].setBBText("[shadow=red]Night " + gdjs.evtTools.common.toString(gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().getFromIndex(10))));
@@ -18445,7 +18879,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbodyObjects1.length;i<l;++i) {
 gdjs.NightCode.GDbodyObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(10059484);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25406636);
 }
 }
 }
@@ -18511,7 +18945,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20748844);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25410532);
 }
 }
 }
@@ -18559,7 +18993,7 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbodyObjects1.length;i<l;++i) {
 gdjs.NightCode.GDbodyObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(14289396);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25420844);
 }
 }
 }
@@ -18599,7 +19033,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11411948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25430676);
 }
 }
 if (isConditionTrue_0) {
@@ -18622,7 +19056,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11412996);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25431564);
 }
 }
 if (isConditionTrue_0) {
@@ -18645,7 +19079,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11413956);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25431924);
 }
 }
 if (isConditionTrue_0) {
@@ -18668,7 +19102,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11415244);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25433028);
 }
 }
 if (isConditionTrue_0) {
@@ -18691,7 +19125,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11412372);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25434036);
 }
 }
 if (isConditionTrue_0) {
@@ -18729,36 +19163,142 @@ gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCo
 
 {
 
+gdjs.NightCode.GDBonnieObjects1.length = 0;
 
-gdjs.NightCode.eventsList65(runtimeScene);
+gdjs.NightCode.GDfredBearObjects1.length = 0;
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+isConditionTrue_1 = !(gdjs.evtTools.sound.isSoundOnChannelPaused(runtimeScene, 242));
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 242));
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+isConditionTrue_1 = gdjs.evtTools.sound.isSoundOnChannelStopped(runtimeScene, 242);
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{gdjs.NightCode.GDBonnieObjects1_1final.length = 0;
+gdjs.NightCode.GDfredBearObjects1_1final.length = 0;
+let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("fredBear"), gdjs.NightCode.GDfredBearObjects2);
+for (var i = 0, k = 0, l = gdjs.NightCode.GDfredBearObjects2.length;i<l;++i) {
+    if ( gdjs.NightCode.GDfredBearObjects2[i].isVisible() ) {
+        isConditionTrue_1 = true;
+        gdjs.NightCode.GDfredBearObjects2[k] = gdjs.NightCode.GDfredBearObjects2[i];
+        ++k;
+    }
+}
+gdjs.NightCode.GDfredBearObjects2.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDfredBearObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDfredBearObjects1_1final.indexOf(gdjs.NightCode.GDfredBearObjects2[j]) === -1 )
+            gdjs.NightCode.GDfredBearObjects1_1final.push(gdjs.NightCode.GDfredBearObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(runtimeScene.getObjects("Bonnie"), gdjs.NightCode.GDBonnieObjects2);
+for (var i = 0, k = 0, l = gdjs.NightCode.GDBonnieObjects2.length;i<l;++i) {
+    if ( gdjs.NightCode.GDBonnieObjects2[i].isVisible() ) {
+        isConditionTrue_1 = true;
+        gdjs.NightCode.GDBonnieObjects2[k] = gdjs.NightCode.GDBonnieObjects2[i];
+        ++k;
+    }
+}
+gdjs.NightCode.GDBonnieObjects2.length = k;
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+    for (let j = 0, jLen = gdjs.NightCode.GDBonnieObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.NightCode.GDBonnieObjects1_1final.indexOf(gdjs.NightCode.GDBonnieObjects2[j]) === -1 )
+            gdjs.NightCode.GDBonnieObjects1_1final.push(gdjs.NightCode.GDBonnieObjects2[j]);
+    }
+}
+}
+{
+gdjs.copyArray(gdjs.NightCode.GDBonnieObjects1_1final, gdjs.NightCode.GDBonnieObjects1);
+gdjs.copyArray(gdjs.NightCode.GDfredBearObjects1_1final, gdjs.NightCode.GDfredBearObjects1);
+}
+}
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.sound.playSoundOnChannel(runtimeScene, "Coldpresc B1.mp3", 242, false, 20, 1);
+}
+
+{ //Subevents
+gdjs.NightCode.eventsList46(runtimeScene);} //End of subevents
+}
+
 }
 
 
 {
 
 
-gdjs.NightCode.eventsList73(runtimeScene);
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 243));
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.NightCode.eventsList47(runtimeScene);} //End of subevents
+}
+
 }
 
 
 {
 
 
-gdjs.NightCode.eventsList83(runtimeScene);
+gdjs.NightCode.eventsList68(runtimeScene);
 }
 
 
 {
 
 
-gdjs.NightCode.eventsList87(runtimeScene);
+gdjs.NightCode.eventsList76(runtimeScene);
 }
 
 
 {
 
 
-gdjs.NightCode.eventsList150(runtimeScene);
+gdjs.NightCode.eventsList86(runtimeScene);
+}
+
+
+{
+
+
+gdjs.NightCode.eventsList90(runtimeScene);
+}
+
+
+{
+
+
+gdjs.NightCode.eventsList153(runtimeScene);
 }
 
 }
@@ -19577,7 +20117,7 @@ gdjs.NightCode.GDpadObjects6.length = 0;
 gdjs.NightCode.GDpadObjects7.length = 0;
 gdjs.NightCode.GDpadObjects8.length = 0;
 
-gdjs.NightCode.eventsList151(runtimeScene);
+gdjs.NightCode.eventsList154(runtimeScene);
 gdjs.NightCode.GDGreyBlockObjects1.length = 0;
 gdjs.NightCode.GDGreyBlockObjects2.length = 0;
 gdjs.NightCode.GDGreyBlockObjects3.length = 0;
