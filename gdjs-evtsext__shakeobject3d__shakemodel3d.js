@@ -85,12 +85,9 @@ gdjs.evtsExt__ShakeObject3D__ShakeModel3D.ShakeModel3D = class ShakeModel3D exte
     return true;
   }
 
-  // Network sync:
-  getNetworkSyncData(syncOptions) {
+  getProperties() {
     return {
-      ...super.getNetworkSyncData(syncOptions),
-      props: {
-        
+      
     TranslationAmplitudeX: this._behaviorData.TranslationAmplitudeX,
     TranslationAmplitudeY: this._behaviorData.TranslationAmplitudeY,
     TranslationAmplitudeZ: this._behaviorData.TranslationAmplitudeZ,
@@ -111,7 +108,14 @@ gdjs.evtsExt__ShakeObject3D__ShakeModel3D.ShakeModel3D = class ShakeModel3D exte
     NoiseTime: this._behaviorData.NoiseTime,
     Object3D: this._behaviorData.Object3D,
     IsStartingAtCreation: this._behaviorData.IsStartingAtCreation,
-      }
+    };
+  }
+
+  // Network sync:
+  getNetworkSyncData(syncOptions) {
+    return {
+      ...super.getNetworkSyncData(syncOptions),
+      props: this.getProperties()
     };
   }
   updateFromNetworkSyncData(networkSyncData, options) {

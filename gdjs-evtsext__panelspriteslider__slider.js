@@ -37,17 +37,21 @@ gdjs.evtsExt__PanelSpriteSlider__Slider.Slider = class Slider extends gdjs.Runti
     return true;
   }
 
-  // Network sync:
-  getNetworkSyncData(syncOptions) {
+  getProperties() {
     return {
-      ...super.getNetworkSyncData(syncOptions),
-      props: {
-        
+      
     CurrentValue: this._behaviorData.CurrentValue,
     MinValue: this._behaviorData.MinValue,
     MaxValue: this._behaviorData.MaxValue,
     StepSize: this._behaviorData.StepSize,
-      }
+    };
+  }
+
+  // Network sync:
+  getNetworkSyncData(syncOptions) {
+    return {
+      ...super.getNetworkSyncData(syncOptions),
+      props: this.getProperties()
     };
   }
   updateFromNetworkSyncData(networkSyncData, options) {

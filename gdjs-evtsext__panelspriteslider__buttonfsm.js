@@ -43,19 +43,23 @@ gdjs.evtsExt__PanelSpriteSlider__ButtonFSM.ButtonFSM = class ButtonFSM extends g
     return true;
   }
 
-  // Network sync:
-  getNetworkSyncData(syncOptions) {
+  getProperties() {
     return {
-      ...super.getNetworkSyncData(syncOptions),
-      props: {
-        
+      
     ShouldCheckHovering: this._behaviorData.ShouldCheckHovering,
     State: this._behaviorData.State,
     TouchId: this._behaviorData.TouchId,
     TouchIsInside: this._behaviorData.TouchIsInside,
     MouseIsInside: this._behaviorData.MouseIsInside,
     Index: this._behaviorData.Index,
-      }
+    };
+  }
+
+  // Network sync:
+  getNetworkSyncData(syncOptions) {
+    return {
+      ...super.getNetworkSyncData(syncOptions),
+      props: this.getProperties()
     };
   }
   updateFromNetworkSyncData(networkSyncData, options) {
